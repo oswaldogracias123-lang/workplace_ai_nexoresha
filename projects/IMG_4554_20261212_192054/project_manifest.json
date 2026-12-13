@@ -1,0 +1,23 @@
+{
+  "project_id": "IMG_4554_20261212_192054",
+  "source_video": "/Users/oswaldo/Documents/AI_WORKFLOW_REELS/IMG_4554.mov",
+  "creative_profile": {
+    "id": "GOOGLE_EDITORIAL",
+    "name": "Google Editorial",
+    "palette": {
+      "bg": "#0B0D12",
+      "primary": "#FAF7F2",
+      "accent": "#FBBC04",
+      "secondary": "#34D399"
+    },
+    "particles": "warm_bokeh_dust"
+  },
+  "duration": 45.567,
+  "scenes_count": 25,
+  "qc_passed": true,
+  "qc_score": 96,
+  "final_export": "/Users/oswaldo/Documents/AI_WORKFLOW_REELS/exports/final/IMG_4554_FINAL_V05.mp4",
+  "editing_plan": "/Users/oswaldo/Documents/AI_WORKFLOW_REELS/projects/IMG_4554_20261212_192054/timeline/editing_plan.json",
+  "transcript": "/Users/oswaldo/Documents/AI_WORKFLOW_REELS/projects/IMG_4554_20261212_192054/analysis/transcript.json",
+  "qc_report": "/Users/oswaldo/Documents/AI_WORKFLOW_REELS/projects/IMG_4554_20261212_192054/reports/qc/qc_report.json"
+}

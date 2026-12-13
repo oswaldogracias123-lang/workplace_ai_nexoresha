@@ -1,0 +1,50 @@
+{
+  "source_path": "/Users/oswaldo/Documents/AI_WORKFLOW_REELS/renderer/public/source_video.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps": 60.0,
+  "duration": 42.75,
+  "video_codec": "h264",
+  "audio_codec": "aac",
+  "has_audio": true,
+  "sample_rate": 48000,
+  "bitrate": 11723586,
+  "aspect_ratio": "1080:1920",
+  "orientation": "portrait",
+  "scene_changes": [],
+  "avg_brightness": 0.719,
+  "lighting_style": "bright_airy",
+  "face_detected_ratio": 0.0,
+  "face_timeline": [],
+  "protected_face_zone": {
+    "cx": 0.5,
+    "cy": 0.35,
+    "x": 0.3,
+    "y": 0.18,
+    "w": 0.4,
+    "h": 0.35
+  },
+  "safe_zones": [
+    {
+      "name": "top_banner",
+      "x": 0.08,
+      "y": 0.06,
+      "w": 0.84,
+      "h": 0.14
+    },
+    {
+      "name": "bottom_caption",
+      "x": 0.08,
+      "y": 0.7,
+      "w": 0.84,
+      "h": 0.22
+    }
+  ],
+  "recommended_crop": {
+    "target_aspect": "9:16",
+    "focus_x": 0.5,
+    "focus_y": 0.4,
+    "strategy": "center_crop"
+  },
+  "head_movement_energy": 0.0
+}

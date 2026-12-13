@@ -1,0 +1,1005 @@
+{
+  "total": 100,
+  "assets": [
+    {
+      "id": "logo_adobe",
+      "category": "logo",
+      "name": "adobe",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/adobe.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_adobe.svg",
+      "public_path": "assets/icons/logo_adobe.svg"
+    },
+    {
+      "id": "logo_adobeaftereffects",
+      "category": "logo",
+      "name": "adobeaftereffects",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/adobeaftereffects.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_adobeaftereffects.svg",
+      "public_path": "assets/icons/logo_adobeaftereffects.svg"
+    },
+    {
+      "id": "logo_adobepremierepro",
+      "category": "logo",
+      "name": "adobepremierepro",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/adobepremierepro.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_adobepremierepro.svg",
+      "public_path": "assets/icons/logo_adobepremierepro.svg"
+    },
+    {
+      "id": "logo_adobephotoshop",
+      "category": "logo",
+      "name": "adobephotoshop",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/adobephotoshop.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_adobephotoshop.svg",
+      "public_path": "assets/icons/logo_adobephotoshop.svg"
+    },
+    {
+      "id": "logo_adobeacrobatreader",
+      "category": "logo",
+      "name": "adobeacrobatreader",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/adobeacrobatreader.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_adobeacrobatreader.svg",
+      "public_path": "assets/icons/logo_adobeacrobatreader.svg"
+    },
+    {
+      "id": "logo_google",
+      "category": "logo",
+      "name": "google",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/google.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_google.svg",
+      "public_path": "assets/icons/logo_google.svg"
+    },
+    {
+      "id": "logo_googlechrome",
+      "category": "logo",
+      "name": "googlechrome",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/googlechrome.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_googlechrome.svg",
+      "public_path": "assets/icons/logo_googlechrome.svg"
+    },
+    {
+      "id": "logo_googledrive",
+      "category": "logo",
+      "name": "googledrive",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/googledrive.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_googledrive.svg",
+      "public_path": "assets/icons/logo_googledrive.svg"
+    },
+    {
+      "id": "logo_youtube",
+      "category": "logo",
+      "name": "youtube",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/youtube.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_youtube.svg",
+      "public_path": "assets/icons/logo_youtube.svg"
+    },
+    {
+      "id": "logo_instagram",
+      "category": "logo",
+      "name": "instagram",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/instagram.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_instagram.svg",
+      "public_path": "assets/icons/logo_instagram.svg"
+    },
+    {
+      "id": "logo_tiktok",
+      "category": "logo",
+      "name": "tiktok",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/tiktok.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_tiktok.svg",
+      "public_path": "assets/icons/logo_tiktok.svg"
+    },
+    {
+      "id": "logo_openai",
+      "category": "logo",
+      "name": "openai",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/openai.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_openai.svg",
+      "public_path": "assets/icons/logo_openai.svg"
+    },
+    {
+      "id": "logo_anthropic",
+      "category": "logo",
+      "name": "anthropic",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/anthropic.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_anthropic.svg",
+      "public_path": "assets/icons/logo_anthropic.svg"
+    },
+    {
+      "id": "logo_figma",
+      "category": "logo",
+      "name": "figma",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/figma.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_figma.svg",
+      "public_path": "assets/icons/logo_figma.svg"
+    },
+    {
+      "id": "logo_notion",
+      "category": "logo",
+      "name": "notion",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/notion.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_notion.svg",
+      "public_path": "assets/icons/logo_notion.svg"
+    },
+    {
+      "id": "logo_slack",
+      "category": "logo",
+      "name": "slack",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/slack.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_slack.svg",
+      "public_path": "assets/icons/logo_slack.svg"
+    },
+    {
+      "id": "logo_discord",
+      "category": "logo",
+      "name": "discord",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/discord.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_discord.svg",
+      "public_path": "assets/icons/logo_discord.svg"
+    },
+    {
+      "id": "logo_github",
+      "category": "logo",
+      "name": "github",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/github.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_github.svg",
+      "public_path": "assets/icons/logo_github.svg"
+    },
+    {
+      "id": "logo_vercel",
+      "category": "logo",
+      "name": "vercel",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/vercel.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_vercel.svg",
+      "public_path": "assets/icons/logo_vercel.svg"
+    },
+    {
+      "id": "logo_python",
+      "category": "logo",
+      "name": "python",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/python.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_python.svg",
+      "public_path": "assets/icons/logo_python.svg"
+    },
+    {
+      "id": "logo_react",
+      "category": "logo",
+      "name": "react",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/react.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_react.svg",
+      "public_path": "assets/icons/logo_react.svg"
+    },
+    {
+      "id": "logo_typescript",
+      "category": "logo",
+      "name": "typescript",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/typescript.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_typescript.svg",
+      "public_path": "assets/icons/logo_typescript.svg"
+    },
+    {
+      "id": "logo_javascript",
+      "category": "logo",
+      "name": "javascript",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/javascript.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_javascript.svg",
+      "public_path": "assets/icons/logo_javascript.svg"
+    },
+    {
+      "id": "logo_ffmpeg",
+      "category": "logo",
+      "name": "ffmpeg",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/ffmpeg.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_ffmpeg.svg",
+      "public_path": "assets/icons/logo_ffmpeg.svg"
+    },
+    {
+      "id": "logo_cloudflare",
+      "category": "logo",
+      "name": "cloudflare",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/cloudflare.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_cloudflare.svg",
+      "public_path": "assets/icons/logo_cloudflare.svg"
+    },
+    {
+      "id": "logo_dropbox",
+      "category": "logo",
+      "name": "dropbox",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/dropbox.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_dropbox.svg",
+      "public_path": "assets/icons/logo_dropbox.svg"
+    },
+    {
+      "id": "logo_canva",
+      "category": "logo",
+      "name": "canva",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/canva.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_canva.svg",
+      "public_path": "assets/icons/logo_canva.svg"
+    },
+    {
+      "id": "logo_spotify",
+      "category": "logo",
+      "name": "spotify",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/spotify.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_spotify.svg",
+      "public_path": "assets/icons/logo_spotify.svg"
+    },
+    {
+      "id": "logo_apple",
+      "category": "logo",
+      "name": "apple",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/apple.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_apple.svg",
+      "public_path": "assets/icons/logo_apple.svg"
+    },
+    {
+      "id": "logo_linkedin",
+      "category": "logo",
+      "name": "linkedin",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/linkedin.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_linkedin.svg",
+      "public_path": "assets/icons/logo_linkedin.svg"
+    },
+    {
+      "id": "logo_x",
+      "category": "logo",
+      "name": "x",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/x.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_x.svg",
+      "public_path": "assets/icons/logo_x.svg"
+    },
+    {
+      "id": "logo_whatsapp",
+      "category": "logo",
+      "name": "whatsapp",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/whatsapp.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_whatsapp.svg",
+      "public_path": "assets/icons/logo_whatsapp.svg"
+    },
+    {
+      "id": "logo_telegram",
+      "category": "logo",
+      "name": "telegram",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/telegram.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_telegram.svg",
+      "public_path": "assets/icons/logo_telegram.svg"
+    },
+    {
+      "id": "logo_stripe",
+      "category": "logo",
+      "name": "stripe",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/stripe.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_stripe.svg",
+      "public_path": "assets/icons/logo_stripe.svg"
+    },
+    {
+      "id": "logo_shopify",
+      "category": "logo",
+      "name": "shopify",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/shopify.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_shopify.svg",
+      "public_path": "assets/icons/logo_shopify.svg"
+    },
+    {
+      "id": "logo_wordpress",
+      "category": "logo",
+      "name": "wordpress",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/wordpress.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_wordpress.svg",
+      "public_path": "assets/icons/logo_wordpress.svg"
+    },
+    {
+      "id": "logo_webflow",
+      "category": "logo",
+      "name": "webflow",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/webflow.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_webflow.svg",
+      "public_path": "assets/icons/logo_webflow.svg"
+    },
+    {
+      "id": "logo_framer",
+      "category": "logo",
+      "name": "framer",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/framer.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_framer.svg",
+      "public_path": "assets/icons/logo_framer.svg"
+    },
+    {
+      "id": "logo_linear",
+      "category": "logo",
+      "name": "linear",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/linear.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_linear.svg",
+      "public_path": "assets/icons/logo_linear.svg"
+    },
+    {
+      "id": "logo_raycast",
+      "category": "logo",
+      "name": "raycast",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/raycast.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_raycast.svg",
+      "public_path": "assets/icons/logo_raycast.svg"
+    },
+    {
+      "id": "logo_arc",
+      "category": "logo",
+      "name": "arc",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/arc.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_arc.svg",
+      "public_path": "assets/icons/logo_arc.svg"
+    },
+    {
+      "id": "logo_brave",
+      "category": "logo",
+      "name": "brave",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/brave.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_brave.svg",
+      "public_path": "assets/icons/logo_brave.svg"
+    },
+    {
+      "id": "logo_safari",
+      "category": "logo",
+      "name": "safari",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/safari.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_safari.svg",
+      "public_path": "assets/icons/logo_safari.svg"
+    },
+    {
+      "id": "logo_firefox",
+      "category": "logo",
+      "name": "firefox",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/firefox.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_firefox.svg",
+      "public_path": "assets/icons/logo_firefox.svg"
+    },
+    {
+      "id": "logo_linux",
+      "category": "logo",
+      "name": "linux",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/linux.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_linux.svg",
+      "public_path": "assets/icons/logo_linux.svg"
+    },
+    {
+      "id": "logo_docker",
+      "category": "logo",
+      "name": "docker",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/docker.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_docker.svg",
+      "public_path": "assets/icons/logo_docker.svg"
+    },
+    {
+      "id": "logo_kubernetes",
+      "category": "logo",
+      "name": "kubernetes",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/kubernetes.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_kubernetes.svg",
+      "public_path": "assets/icons/logo_kubernetes.svg"
+    },
+    {
+      "id": "logo_amazonaws",
+      "category": "logo",
+      "name": "amazonaws",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/amazonaws.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_amazonaws.svg",
+      "public_path": "assets/icons/logo_amazonaws.svg"
+    },
+    {
+      "id": "logo_firebase",
+      "category": "logo",
+      "name": "firebase",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/firebase.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_firebase.svg",
+      "public_path": "assets/icons/logo_firebase.svg"
+    },
+    {
+      "id": "logo_supabase",
+      "category": "logo",
+      "name": "supabase",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/supabase.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_supabase.svg",
+      "public_path": "assets/icons/logo_supabase.svg"
+    },
+    {
+      "id": "logo_mongodb",
+      "category": "logo",
+      "name": "mongodb",
+      "source_url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/mongodb.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/logo_mongodb.svg",
+      "public_path": "assets/icons/logo_mongodb.svg"
+    },
+    {
+      "id": "icon_file-text",
+      "category": "icon",
+      "name": "file-text",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/file-text.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_file-text.svg",
+      "public_path": "assets/icons/icon_file-text.svg"
+    },
+    {
+      "id": "icon_file-video",
+      "category": "icon",
+      "name": "file-video",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/file-video.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_file-video.svg",
+      "public_path": "assets/icons/icon_file-video.svg"
+    },
+    {
+      "id": "icon_file-audio",
+      "category": "icon",
+      "name": "file-audio",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/file-audio.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_file-audio.svg",
+      "public_path": "assets/icons/icon_file-audio.svg"
+    },
+    {
+      "id": "icon_file-image",
+      "category": "icon",
+      "name": "file-image",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/file-image.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_file-image.svg",
+      "public_path": "assets/icons/icon_file-image.svg"
+    },
+    {
+      "id": "icon_file-code",
+      "category": "icon",
+      "name": "file-code",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/file-code.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_file-code.svg",
+      "public_path": "assets/icons/icon_file-code.svg"
+    },
+    {
+      "id": "icon_file-archive",
+      "category": "icon",
+      "name": "file-archive",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/file-archive.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_file-archive.svg",
+      "public_path": "assets/icons/icon_file-archive.svg"
+    },
+    {
+      "id": "icon_folder",
+      "category": "icon",
+      "name": "folder",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/folder.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_folder.svg",
+      "public_path": "assets/icons/icon_folder.svg"
+    },
+    {
+      "id": "icon_upload",
+      "category": "icon",
+      "name": "upload",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/upload.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_upload.svg",
+      "public_path": "assets/icons/icon_upload.svg"
+    },
+    {
+      "id": "icon_download",
+      "category": "icon",
+      "name": "download",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/download.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_download.svg",
+      "public_path": "assets/icons/icon_download.svg"
+    },
+    {
+      "id": "icon_scissors",
+      "category": "icon",
+      "name": "scissors",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/scissors.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_scissors.svg",
+      "public_path": "assets/icons/icon_scissors.svg"
+    },
+    {
+      "id": "icon_minimize-2",
+      "category": "icon",
+      "name": "minimize-2",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/minimize-2.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_minimize-2.svg",
+      "public_path": "assets/icons/icon_minimize-2.svg"
+    },
+    {
+      "id": "icon_maximize-2",
+      "category": "icon",
+      "name": "maximize-2",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/maximize-2.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_maximize-2.svg",
+      "public_path": "assets/icons/icon_maximize-2.svg"
+    },
+    {
+      "id": "icon_layers",
+      "category": "icon",
+      "name": "layers",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/layers.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_layers.svg",
+      "public_path": "assets/icons/icon_layers.svg"
+    },
+    {
+      "id": "icon_refresh-cw",
+      "category": "icon",
+      "name": "refresh-cw",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/refresh-cw.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_refresh-cw.svg",
+      "public_path": "assets/icons/icon_refresh-cw.svg"
+    },
+    {
+      "id": "icon_link-2",
+      "category": "icon",
+      "name": "link-2",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/link-2.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_link-2.svg",
+      "public_path": "assets/icons/icon_link-2.svg"
+    },
+    {
+      "id": "icon_sparkles",
+      "category": "icon",
+      "name": "sparkles",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/sparkles.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_sparkles.svg",
+      "public_path": "assets/icons/icon_sparkles.svg"
+    },
+    {
+      "id": "icon_wand-2",
+      "category": "icon",
+      "name": "wand-2",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/wand-2.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_wand-2.svg",
+      "public_path": "assets/icons/icon_wand-2.svg"
+    },
+    {
+      "id": "icon_zap",
+      "category": "icon",
+      "name": "zap",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/zap.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_zap.svg",
+      "public_path": "assets/icons/icon_zap.svg"
+    },
+    {
+      "id": "icon_cpu",
+      "category": "icon",
+      "name": "cpu",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/cpu.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_cpu.svg",
+      "public_path": "assets/icons/icon_cpu.svg"
+    },
+    {
+      "id": "icon_database",
+      "category": "icon",
+      "name": "database",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/database.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_database.svg",
+      "public_path": "assets/icons/icon_database.svg"
+    },
+    {
+      "id": "icon_hard-drive",
+      "category": "icon",
+      "name": "hard-drive",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/hard-drive.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_hard-drive.svg",
+      "public_path": "assets/icons/icon_hard-drive.svg"
+    },
+    {
+      "id": "icon_cloud",
+      "category": "icon",
+      "name": "cloud",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/cloud.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_cloud.svg",
+      "public_path": "assets/icons/icon_cloud.svg"
+    },
+    {
+      "id": "icon_globe",
+      "category": "icon",
+      "name": "globe",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/globe.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_globe.svg",
+      "public_path": "assets/icons/icon_globe.svg"
+    },
+    {
+      "id": "icon_lock",
+      "category": "icon",
+      "name": "lock",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/lock.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_lock.svg",
+      "public_path": "assets/icons/icon_lock.svg"
+    },
+    {
+      "id": "icon_shield-check",
+      "category": "icon",
+      "name": "shield-check",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/shield-check.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_shield-check.svg",
+      "public_path": "assets/icons/icon_shield-check.svg"
+    },
+    {
+      "id": "icon_check-circle-2",
+      "category": "icon",
+      "name": "check-circle-2",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/check-circle-2.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_check-circle-2.svg",
+      "public_path": "assets/icons/icon_check-circle-2.svg"
+    },
+    {
+      "id": "icon_arrow-right",
+      "category": "icon",
+      "name": "arrow-right",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/arrow-right.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_arrow-right.svg",
+      "public_path": "assets/icons/icon_arrow-right.svg"
+    },
+    {
+      "id": "icon_arrow-up-right",
+      "category": "icon",
+      "name": "arrow-up-right",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/arrow-up-right.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_arrow-up-right.svg",
+      "public_path": "assets/icons/icon_arrow-up-right.svg"
+    },
+    {
+      "id": "icon_mouse-pointer-click",
+      "category": "icon",
+      "name": "mouse-pointer-click",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/mouse-pointer-click.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_mouse-pointer-click.svg",
+      "public_path": "assets/icons/icon_mouse-pointer-click.svg"
+    },
+    {
+      "id": "icon_sliders",
+      "category": "icon",
+      "name": "sliders",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/sliders.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_sliders.svg",
+      "public_path": "assets/icons/icon_sliders.svg"
+    },
+    {
+      "id": "icon_settings",
+      "category": "icon",
+      "name": "settings",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/settings.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_settings.svg",
+      "public_path": "assets/icons/icon_settings.svg"
+    },
+    {
+      "id": "icon_terminal",
+      "category": "icon",
+      "name": "terminal",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/terminal.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_terminal.svg",
+      "public_path": "assets/icons/icon_terminal.svg"
+    },
+    {
+      "id": "icon_code-2",
+      "category": "icon",
+      "name": "code-2",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/code-2.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_code-2.svg",
+      "public_path": "assets/icons/icon_code-2.svg"
+    },
+    {
+      "id": "icon_braces",
+      "category": "icon",
+      "name": "braces",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/braces.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_braces.svg",
+      "public_path": "assets/icons/icon_braces.svg"
+    },
+    {
+      "id": "icon_search",
+      "category": "icon",
+      "name": "search",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/search.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_search.svg",
+      "public_path": "assets/icons/icon_search.svg"
+    },
+    {
+      "id": "icon_play",
+      "category": "icon",
+      "name": "play",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/play.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_play.svg",
+      "public_path": "assets/icons/icon_play.svg"
+    },
+    {
+      "id": "icon_pause",
+      "category": "icon",
+      "name": "pause",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/pause.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_pause.svg",
+      "public_path": "assets/icons/icon_pause.svg"
+    },
+    {
+      "id": "icon_volume-2",
+      "category": "icon",
+      "name": "volume-2",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/volume-2.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_volume-2.svg",
+      "public_path": "assets/icons/icon_volume-2.svg"
+    },
+    {
+      "id": "icon_music",
+      "category": "icon",
+      "name": "music",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/music.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_music.svg",
+      "public_path": "assets/icons/icon_music.svg"
+    },
+    {
+      "id": "icon_mic",
+      "category": "icon",
+      "name": "mic",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/mic.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_mic.svg",
+      "public_path": "assets/icons/icon_mic.svg"
+    },
+    {
+      "id": "icon_camera",
+      "category": "icon",
+      "name": "camera",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/camera.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_camera.svg",
+      "public_path": "assets/icons/icon_camera.svg"
+    },
+    {
+      "id": "icon_video",
+      "category": "icon",
+      "name": "video",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/video.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_video.svg",
+      "public_path": "assets/icons/icon_video.svg"
+    },
+    {
+      "id": "icon_image",
+      "category": "icon",
+      "name": "image",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/image.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_image.svg",
+      "public_path": "assets/icons/icon_image.svg"
+    },
+    {
+      "id": "icon_crop",
+      "category": "icon",
+      "name": "crop",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/crop.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_crop.svg",
+      "public_path": "assets/icons/icon_crop.svg"
+    },
+    {
+      "id": "icon_type",
+      "category": "icon",
+      "name": "type",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/type.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_type.svg",
+      "public_path": "assets/icons/icon_type.svg"
+    },
+    {
+      "id": "icon_bold",
+      "category": "icon",
+      "name": "bold",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/bold.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_bold.svg",
+      "public_path": "assets/icons/icon_bold.svg"
+    },
+    {
+      "id": "icon_italic",
+      "category": "icon",
+      "name": "italic",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/italic.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_italic.svg",
+      "public_path": "assets/icons/icon_italic.svg"
+    },
+    {
+      "id": "icon_layout",
+      "category": "icon",
+      "name": "layout",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/layout.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_layout.svg",
+      "public_path": "assets/icons/icon_layout.svg"
+    },
+    {
+      "id": "icon_grid",
+      "category": "icon",
+      "name": "grid",
+      "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/grid.svg",
+      "license": "CC0 / MIT / ISC Open Source",
+      "file_type": "svg",
+      "local_path": "assets/icons/icon_grid.svg",
+      "public_path": "assets/icons/icon_grid.svg"
+    }
+  ]
+}

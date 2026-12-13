@@ -1,0 +1,50 @@
+{
+  "source_path": "/Users/oswaldo/Desktop/IMG_4523.mov",
+  "width": 1920,
+  "height": 1080,
+  "fps": 60.0,
+  "duration": 45.055,
+  "video_codec": "hevc",
+  "audio_codec": "aac",
+  "has_audio": true,
+  "sample_rate": 48000,
+  "bitrate": 13404112,
+  "aspect_ratio": "1920:1080",
+  "orientation": "landscape",
+  "scene_changes": [],
+  "avg_brightness": 0.717,
+  "lighting_style": "bright_airy",
+  "face_detected_ratio": 0.0,
+  "face_timeline": [],
+  "protected_face_zone": {
+    "cx": 0.5,
+    "cy": 0.35,
+    "x": 0.3,
+    "y": 0.18,
+    "w": 0.4,
+    "h": 0.35
+  },
+  "safe_zones": [
+    {
+      "name": "top_banner",
+      "x": 0.08,
+      "y": 0.06,
+      "w": 0.84,
+      "h": 0.14
+    },
+    {
+      "name": "bottom_caption",
+      "x": 0.08,
+      "y": 0.7,
+      "w": 0.84,
+      "h": 0.22
+    }
+  ],
+  "recommended_crop": {
+    "target_aspect": "9:16",
+    "focus_x": 0.5,
+    "focus_y": 0.4,
+    "strategy": "center_crop"
+  },
+  "head_movement_energy": 0.0
+}

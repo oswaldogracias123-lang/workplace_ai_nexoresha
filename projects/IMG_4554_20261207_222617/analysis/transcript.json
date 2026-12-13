@@ -1,0 +1,1956 @@
+{
+  "source_path": "/Users/oswaldo/Documents/AI_WORKFLOW_REELS/renderer/public/source_video.mp4",
+  "language": "en",
+  "model_used": "ggml-small.en.bin",
+  "full_text": "What if I told you Google has some amazing free AI tools that could both save you time and money. And here are 5 that you should definitely check out. First is Pomelli. Just paste your website link and it generates the social media content and marketing ideas for your brand. Next is stitch. Describe the app or website you have in mind and it will turn your idea into a complete interface design. Then there's Opal. Instead of manually creating complicated automations, just describe what you want and it will build a workflow for you. Google Spark works like a personal AI assistant that can handle tasks in the background while you focus on other things. And finally, Mixboard. You can generate images, experiment with different ideas and create creative mood boards all in one place. And these are just 5 of the many tools Google has to offer.",
+  "sentences": [
+    {
+      "id": "sent_001",
+      "text": "What if I told you Google has some amazing free AI tools that could both save you time",
+      "start": 0.0,
+      "end": 5.06,
+      "words": [
+        {
+          "word": "What",
+          "start": 0.05,
+          "end": 0.31,
+          "probability": 0.66
+        },
+        {
+          "word": "if",
+          "start": 0.31,
+          "end": 0.45,
+          "probability": 0.966
+        },
+        {
+          "word": "I",
+          "start": 0.52,
+          "end": 0.53,
+          "probability": 0.863
+        },
+        {
+          "word": "told",
+          "start": 0.61,
+          "end": 0.84,
+          "probability": 0.958
+        },
+        {
+          "word": "you",
+          "start": 0.84,
+          "end": 1.05,
+          "probability": 0.976
+        },
+        {
+          "word": "Google",
+          "start": 1.13,
+          "end": 1.54,
+          "probability": 0.766
+        },
+        {
+          "word": "has",
+          "start": 1.54,
+          "end": 1.74,
+          "probability": 0.973
+        },
+        {
+          "word": "some",
+          "start": 1.81,
+          "end": 2.08,
+          "probability": 0.952
+        },
+        {
+          "word": "amazing",
+          "start": 2.08,
+          "end": 2.67,
+          "probability": 0.962
+        },
+        {
+          "word": "free",
+          "start": 2.75,
+          "end": 3.05,
+          "probability": 0.918
+        },
+        {
+          "word": "AI",
+          "start": 3.05,
+          "end": 3.23,
+          "probability": 0.958
+        },
+        {
+          "word": "tools",
+          "start": 3.23,
+          "end": 3.71,
+          "probability": 0.811
+        },
+        {
+          "word": "that",
+          "start": 3.71,
+          "end": 4.0,
+          "probability": 0.849
+        },
+        {
+          "word": "could",
+          "start": 4.0,
+          "end": 4.12,
+          "probability": 0.837
+        },
+        {
+          "word": "both",
+          "start": 4.12,
+          "end": 4.28,
+          "probability": 0.805
+        },
+        {
+          "word": "save",
+          "start": 4.28,
+          "end": 4.5,
+          "probability": 0.983
+        },
+        {
+          "word": "you",
+          "start": 4.57,
+          "end": 4.77,
+          "probability": 0.954
+        },
+        {
+          "word": "time",
+          "start": 4.77,
+          "end": 4.98,
+          "probability": 0.977
+        }
+      ]
+    },
+    {
+      "id": "sent_002",
+      "text": "and money.",
+      "start": 5.06,
+      "end": 6.06,
+      "words": [
+        {
+          "word": "and",
+          "start": 5.11,
+          "end": 5.43,
+          "probability": 0.97
+        },
+        {
+          "word": "money.",
+          "start": 5.67,
+          "end": 6.06,
+          "probability": 0.43
+        }
+      ]
+    },
+    {
+      "id": "sent_003",
+      "text": "And here are 5 that you should definitely check out.",
+      "start": 6.06,
+      "end": 8.44,
+      "words": [
+        {
+          "word": "And",
+          "start": 6.1,
+          "end": 6.2,
+          "probability": 0.764
+        },
+        {
+          "word": "here",
+          "start": 6.2,
+          "end": 6.39,
+          "probability": 0.955
+        },
+        {
+          "word": "are",
+          "start": 6.39,
+          "end": 6.52,
+          "probability": 0.973
+        },
+        {
+          "word": "5",
+          "start": 6.59,
+          "end": 6.6,
+          "probability": 0.701
+        },
+        {
+          "word": "that",
+          "start": 6.67,
+          "end": 6.86,
+          "probability": 0.893
+        },
+        {
+          "word": "you",
+          "start": 6.86,
+          "end": 7.0,
+          "probability": 0.976
+        },
+        {
+          "word": "should",
+          "start": 7.0,
+          "end": 7.29,
+          "probability": 0.99
+        },
+        {
+          "word": "definitely",
+          "start": 7.29,
+          "end": 7.77,
+          "probability": 0.807
+        },
+        {
+          "word": "check",
+          "start": 7.77,
+          "end": 7.98,
+          "probability": 0.914
+        },
+        {
+          "word": "out.",
+          "start": 8.1,
+          "end": 8.44,
+          "probability": 0.895
+        }
+      ]
+    },
+    {
+      "id": "sent_004",
+      "text": "First is Pomelli.",
+      "start": 8.44,
+      "end": 9.44,
+      "words": [
+        {
+          "word": "First",
+          "start": 8.49,
+          "end": 8.75,
+          "probability": 0.8
+        },
+        {
+          "word": "is",
+          "start": 8.75,
+          "end": 8.85,
+          "probability": 0.945
+        },
+        {
+          "word": "Pomelli.",
+          "start": 9.05,
+          "end": 9.44,
+          "probability": 0.404
+        }
+      ]
+    },
+    {
+      "id": "sent_005",
+      "text": "Just paste your website link and it generates the social media content and marketing ideas",
+      "start": 9.44,
+      "end": 13.68,
+      "words": [
+        {
+          "word": "Just",
+          "start": 9.49,
+          "end": 9.65,
+          "probability": 0.969
+        },
+        {
+          "word": "paste",
+          "start": 9.66,
+          "end": 9.9,
+          "probability": 0.983
+        },
+        {
+          "word": "your",
+          "start": 10.05,
+          "end": 10.15,
+          "probability": 0.964
+        },
+        {
+          "word": "website",
+          "start": 10.15,
+          "end": 10.49,
+          "probability": 0.971
+        },
+        {
+          "word": "link",
+          "start": 10.57,
+          "end": 10.73,
+          "probability": 0.987
+        },
+        {
+          "word": "and",
+          "start": 10.75,
+          "end": 10.92,
+          "probability": 0.929
+        },
+        {
+          "word": "it",
+          "start": 10.92,
+          "end": 10.99,
+          "probability": 0.983
+        },
+        {
+          "word": "generates",
+          "start": 11.05,
+          "end": 11.53,
+          "probability": 0.659
+        },
+        {
+          "word": "the",
+          "start": 11.53,
+          "end": 11.69,
+          "probability": 0.852
+        },
+        {
+          "word": "social",
+          "start": 11.69,
+          "end": 12.02,
+          "probability": 0.954
+        },
+        {
+          "word": "media",
+          "start": 12.02,
+          "end": 12.29,
+          "probability": 0.991
+        },
+        {
+          "word": "content",
+          "start": 12.29,
+          "end": 12.68,
+          "probability": 0.985
+        },
+        {
+          "word": "and",
+          "start": 12.68,
+          "end": 12.84,
+          "probability": 0.948
+        },
+        {
+          "word": "marketing",
+          "start": 12.84,
+          "end": 13.3,
+          "probability": 0.986
+        },
+        {
+          "word": "ideas",
+          "start": 13.42,
+          "end": 13.68,
+          "probability": 0.982
+        }
+      ]
+    },
+    {
+      "id": "sent_006",
+      "text": "for your brand.",
+      "start": 13.68,
+      "end": 14.68,
+      "words": [
+        {
+          "word": "for",
+          "start": 13.73,
+          "end": 13.88,
+          "probability": 0.976
+        },
+        {
+          "word": "your",
+          "start": 13.88,
+          "end": 14.13,
+          "probability": 0.969
+        },
+        {
+          "word": "brand.",
+          "start": 14.29,
+          "end": 14.68,
+          "probability": 0.973
+        }
+      ]
+    },
+    {
+      "id": "sent_007",
+      "text": "Next is stitch.",
+      "start": 14.68,
+      "end": 15.68,
+      "words": [
+        {
+          "word": "Next",
+          "start": 14.73,
+          "end": 14.94,
+          "probability": 0.996
+        },
+        {
+          "word": "is",
+          "start": 14.94,
+          "end": 15.07,
+          "probability": 0.98
+        },
+        {
+          "word": "stitch.",
+          "start": 15.29,
+          "end": 15.68,
+          "probability": 0.547
+        }
+      ]
+    },
+    {
+      "id": "sent_008",
+      "text": "Describe the app or website you have in mind and it will turn your idea into a complete",
+      "start": 15.68,
+      "end": 19.62,
+      "words": [
+        {
+          "word": "Describe",
+          "start": 15.73,
+          "end": 16.12,
+          "probability": 0.932
+        },
+        {
+          "word": "the",
+          "start": 16.21,
+          "end": 16.22,
+          "probability": 0.995
+        },
+        {
+          "word": "app",
+          "start": 16.29,
+          "end": 16.44,
+          "probability": 0.715
+        },
+        {
+          "word": "or",
+          "start": 16.46,
+          "end": 16.52,
+          "probability": 0.983
+        },
+        {
+          "word": "website",
+          "start": 16.59,
+          "end": 16.94,
+          "probability": 0.984
+        },
+        {
+          "word": "you",
+          "start": 16.94,
+          "end": 17.1,
+          "probability": 0.972
+        },
+        {
+          "word": "have",
+          "start": 17.1,
+          "end": 17.32,
+          "probability": 0.998
+        },
+        {
+          "word": "in",
+          "start": 17.32,
+          "end": 17.42,
+          "probability": 0.995
+        },
+        {
+          "word": "mind",
+          "start": 17.49,
+          "end": 17.6,
+          "probability": 0.994
+        },
+        {
+          "word": "and",
+          "start": 17.72,
+          "end": 17.81,
+          "probability": 0.921
+        },
+        {
+          "word": "it",
+          "start": 17.81,
+          "end": 17.92,
+          "probability": 0.989
+        },
+        {
+          "word": "will",
+          "start": 17.92,
+          "end": 18.14,
+          "probability": 0.976
+        },
+        {
+          "word": "turn",
+          "start": 18.14,
+          "end": 18.35,
+          "probability": 0.993
+        },
+        {
+          "word": "your",
+          "start": 18.43,
+          "end": 18.58,
+          "probability": 0.99
+        },
+        {
+          "word": "idea",
+          "start": 18.58,
+          "end": 18.8,
+          "probability": 0.944
+        },
+        {
+          "word": "into",
+          "start": 18.8,
+          "end": 18.93,
+          "probability": 0.983
+        },
+        {
+          "word": "a",
+          "start": 19.05,
+          "end": 19.07,
+          "probability": 0.974
+        },
+        {
+          "word": "complete",
+          "start": 19.07,
+          "end": 19.55,
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "id": "sent_009",
+      "text": "interface design.",
+      "start": 19.62,
+      "end": 21.04,
+      "words": [
+        {
+          "word": "interface",
+          "start": 19.88,
+          "end": 20.33,
+          "probability": 0.946
+        },
+        {
+          "word": "design.",
+          "start": 20.33,
+          "end": 21.04,
+          "probability": 0.965
+        }
+      ]
+    },
+    {
+      "id": "sent_010",
+      "text": "Then there's Opal.",
+      "start": 21.04,
+      "end": 22.04,
+      "words": [
+        {
+          "word": "Then",
+          "start": 21.09,
+          "end": 21.24,
+          "probability": 0.995
+        },
+        {
+          "word": "there's",
+          "start": 21.25,
+          "end": 21.58,
+          "probability": 0.879
+        },
+        {
+          "word": "Opal.",
+          "start": 21.65,
+          "end": 22.04,
+          "probability": 0.576
+        }
+      ]
+    },
+    {
+      "id": "sent_011",
+      "text": "Instead of manually creating complicated automations, just describe what you want and it will build",
+      "start": 22.04,
+      "end": 27.18,
+      "words": [
+        {
+          "word": "Instead",
+          "start": 22.09,
+          "end": 22.46,
+          "probability": 0.992
+        },
+        {
+          "word": "of",
+          "start": 22.56,
+          "end": 22.58,
+          "probability": 0.999
+        },
+        {
+          "word": "manually",
+          "start": 22.65,
+          "end": 23.08,
+          "probability": 0.995
+        },
+        {
+          "word": "creating",
+          "start": 23.08,
+          "end": 23.57,
+          "probability": 0.983
+        },
+        {
+          "word": "complicated",
+          "start": 23.57,
+          "end": 24.24,
+          "probability": 0.992
+        },
+        {
+          "word": "automations,",
+          "start": 24.24,
+          "end": 25.05,
+          "probability": 0.814
+        },
+        {
+          "word": "just",
+          "start": 25.05,
+          "end": 25.29,
+          "probability": 0.967
+        },
+        {
+          "word": "describe",
+          "start": 25.29,
+          "end": 25.75,
+          "probability": 0.991
+        },
+        {
+          "word": "what",
+          "start": 25.78,
+          "end": 25.92,
+          "probability": 0.995
+        },
+        {
+          "word": "you",
+          "start": 26.02,
+          "end": 26.2,
+          "probability": 0.994
+        },
+        {
+          "word": "want",
+          "start": 26.2,
+          "end": 26.52,
+          "probability": 0.998
+        },
+        {
+          "word": "and",
+          "start": 26.52,
+          "end": 26.68,
+          "probability": 0.948
+        },
+        {
+          "word": "it",
+          "start": 26.68,
+          "end": 26.69,
+          "probability": 0.966
+        },
+        {
+          "word": "will",
+          "start": 26.79,
+          "end": 26.95,
+          "probability": 0.987
+        },
+        {
+          "word": "build",
+          "start": 26.95,
+          "end": 27.18,
+          "probability": 0.975
+        }
+      ]
+    },
+    {
+      "id": "sent_012",
+      "text": "a workflow for you.",
+      "start": 27.18,
+      "end": 28.18,
+      "words": [
+        {
+          "word": "a",
+          "start": 27.19,
+          "end": 27.23,
+          "probability": 0.792
+        },
+        {
+          "word": "workflow",
+          "start": 27.23,
+          "end": 27.65,
+          "probability": 0.982
+        },
+        {
+          "word": "for",
+          "start": 27.71,
+          "end": 27.83,
+          "probability": 0.991
+        },
+        {
+          "word": "you.",
+          "start": 27.83,
+          "end": 28.18,
+          "probability": 0.995
+        }
+      ]
+    },
+    {
+      "id": "sent_013",
+      "text": "Google Spark works like a personal AI assistant that can handle tasks in the background while",
+      "start": 28.18,
+      "end": 33.12,
+      "words": [
+        {
+          "word": "Google",
+          "start": 28.23,
+          "end": 28.57,
+          "probability": 0.914
+        },
+        {
+          "word": "Spark",
+          "start": 28.79,
+          "end": 28.89,
+          "probability": 0.786
+        },
+        {
+          "word": "works",
+          "start": 28.96,
+          "end": 29.23,
+          "probability": 0.933
+        },
+        {
+          "word": "like",
+          "start": 29.23,
+          "end": 29.47,
+          "probability": 0.951
+        },
+        {
+          "word": "a",
+          "start": 29.5,
+          "end": 29.55,
+          "probability": 0.972
+        },
+        {
+          "word": "personal",
+          "start": 29.55,
+          "end": 30.07,
+          "probability": 0.972
+        },
+        {
+          "word": "AI",
+          "start": 30.07,
+          "end": 30.1,
+          "probability": 0.974
+        },
+        {
+          "word": "assistant",
+          "start": 30.22,
+          "end": 30.79,
+          "probability": 0.88
+        },
+        {
+          "word": "that",
+          "start": 30.79,
+          "end": 31.05,
+          "probability": 0.975
+        },
+        {
+          "word": "can",
+          "start": 31.05,
+          "end": 31.24,
+          "probability": 0.993
+        },
+        {
+          "word": "handle",
+          "start": 31.24,
+          "end": 31.63,
+          "probability": 0.971
+        },
+        {
+          "word": "tasks",
+          "start": 31.63,
+          "end": 31.89,
+          "probability": 0.988
+        },
+        {
+          "word": "in",
+          "start": 31.95,
+          "end": 32.06,
+          "probability": 0.99
+        },
+        {
+          "word": "the",
+          "start": 32.16,
+          "end": 32.23,
+          "probability": 0.985
+        },
+        {
+          "word": "background",
+          "start": 32.3,
+          "end": 33.02,
+          "probability": 0.987
+        },
+        {
+          "word": "while",
+          "start": 33.02,
+          "end": 33.12,
+          "probability": 0.919
+        }
+      ]
+    },
+    {
+      "id": "sent_014",
+      "text": "you focus on other things.",
+      "start": 33.12,
+      "end": 34.8,
+      "words": [
+        {
+          "word": "you",
+          "start": 33.17,
+          "end": 33.32,
+          "probability": 0.995
+        },
+        {
+          "word": "focus",
+          "start": 33.37,
+          "end": 33.67,
+          "probability": 0.99
+        },
+        {
+          "word": "on",
+          "start": 33.73,
+          "end": 33.81,
+          "probability": 0.994
+        },
+        {
+          "word": "other",
+          "start": 33.81,
+          "end": 34.15,
+          "probability": 0.974
+        },
+        {
+          "word": "things.",
+          "start": 34.15,
+          "end": 34.8,
+          "probability": 0.962
+        }
+      ]
+    },
+    {
+      "id": "sent_015",
+      "text": "And finally, Mixboard.",
+      "start": 34.8,
+      "end": 35.8,
+      "words": [
+        {
+          "word": "And",
+          "start": 34.81,
+          "end": 34.93,
+          "probability": 0.983
+        },
+        {
+          "word": "finally,",
+          "start": 34.93,
+          "end": 35.33,
+          "probability": 0.763
+        },
+        {
+          "word": "Mixboard.",
+          "start": 35.41,
+          "end": 35.8,
+          "probability": 0.744
+        }
+      ]
+    },
+    {
+      "id": "sent_016",
+      "text": "You can generate images, experiment with different ideas and create creative mood boards all",
+      "start": 35.8,
+      "end": 41.0,
+      "words": [
+        {
+          "word": "You",
+          "start": 35.85,
+          "end": 35.99,
+          "probability": 0.961
+        },
+        {
+          "word": "can",
+          "start": 35.99,
+          "end": 36.18,
+          "probability": 0.996
+        },
+        {
+          "word": "generate",
+          "start": 36.41,
+          "end": 36.64,
+          "probability": 1.0
+        },
+        {
+          "word": "images,",
+          "start": 36.71,
+          "end": 37.19,
+          "probability": 0.987
+        },
+        {
+          "word": "experiment",
+          "start": 37.19,
+          "end": 37.72,
+          "probability": 0.983
+        },
+        {
+          "word": "with",
+          "start": 37.84,
+          "end": 38.08,
+          "probability": 0.994
+        },
+        {
+          "word": "different",
+          "start": 38.08,
+          "end": 38.66,
+          "probability": 0.991
+        },
+        {
+          "word": "ideas",
+          "start": 38.66,
+          "end": 38.98,
+          "probability": 0.997
+        },
+        {
+          "word": "and",
+          "start": 38.98,
+          "end": 39.05,
+          "probability": 0.768
+        },
+        {
+          "word": "create",
+          "start": 39.17,
+          "end": 39.52,
+          "probability": 0.968
+        },
+        {
+          "word": "creative",
+          "start": 39.57,
+          "end": 40.06,
+          "probability": 0.985
+        },
+        {
+          "word": "mood",
+          "start": 40.06,
+          "end": 40.3,
+          "probability": 0.682
+        },
+        {
+          "word": "boards",
+          "start": 40.37,
+          "end": 40.78,
+          "probability": 0.749
+        },
+        {
+          "word": "all",
+          "start": 40.79,
+          "end": 41.0,
+          "probability": 0.848
+        }
+      ]
+    },
+    {
+      "id": "sent_017",
+      "text": "in one place.",
+      "start": 41.0,
+      "end": 42.16,
+      "words": [
+        {
+          "word": "in",
+          "start": 41.05,
+          "end": 41.17,
+          "probability": 0.996
+        },
+        {
+          "word": "one",
+          "start": 41.17,
+          "end": 41.42,
+          "probability": 0.979
+        },
+        {
+          "word": "place.",
+          "start": 41.61,
+          "end": 42.16,
+          "probability": 0.955
+        }
+      ]
+    },
+    {
+      "id": "sent_018",
+      "text": "And these are just 5 of the many tools Google has to offer.",
+      "start": 42.16,
+      "end": 45.52,
+      "words": [
+        {
+          "word": "And",
+          "start": 42.21,
+          "end": 42.35,
+          "probability": 0.98
+        },
+        {
+          "word": "these",
+          "start": 42.35,
+          "end": 42.57,
+          "probability": 0.959
+        },
+        {
+          "word": "are",
+          "start": 42.77,
+          "end": 42.86,
+          "probability": 0.998
+        },
+        {
+          "word": "just",
+          "start": 42.86,
+          "end": 43.12,
+          "probability": 0.991
+        },
+        {
+          "word": "5",
+          "start": 43.12,
+          "end": 43.31,
+          "probability": 0.885
+        },
+        {
+          "word": "of",
+          "start": 43.31,
+          "end": 43.44,
+          "probability": 0.99
+        },
+        {
+          "word": "the",
+          "start": 43.44,
+          "end": 43.63,
+          "probability": 0.984
+        },
+        {
+          "word": "many",
+          "start": 43.63,
+          "end": 43.89,
+          "probability": 0.988
+        },
+        {
+          "word": "tools",
+          "start": 43.89,
+          "end": 44.21,
+          "probability": 0.988
+        },
+        {
+          "word": "Google",
+          "start": 44.21,
+          "end": 44.6,
+          "probability": 0.955
+        },
+        {
+          "word": "has",
+          "start": 44.6,
+          "end": 44.79,
+          "probability": 0.993
+        },
+        {
+          "word": "to",
+          "start": 44.79,
+          "end": 44.92,
+          "probability": 0.999
+        },
+        {
+          "word": "offer.",
+          "start": 44.92,
+          "end": 45.41,
+          "probability": 0.975
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "word": "What",
+      "start": 0.05,
+      "end": 0.31,
+      "probability": 0.66
+    },
+    {
+      "word": "if",
+      "start": 0.31,
+      "end": 0.45,
+      "probability": 0.966
+    },
+    {
+      "word": "I",
+      "start": 0.52,
+      "end": 0.53,
+      "probability": 0.863
+    },
+    {
+      "word": "told",
+      "start": 0.61,
+      "end": 0.84,
+      "probability": 0.958
+    },
+    {
+      "word": "you",
+      "start": 0.84,
+      "end": 1.05,
+      "probability": 0.976
+    },
+    {
+      "word": "Google",
+      "start": 1.13,
+      "end": 1.54,
+      "probability": 0.766
+    },
+    {
+      "word": "has",
+      "start": 1.54,
+      "end": 1.74,
+      "probability": 0.973
+    },
+    {
+      "word": "some",
+      "start": 1.81,
+      "end": 2.08,
+      "probability": 0.952
+    },
+    {
+      "word": "amazing",
+      "start": 2.08,
+      "end": 2.67,
+      "probability": 0.962
+    },
+    {
+      "word": "free",
+      "start": 2.75,
+      "end": 3.05,
+      "probability": 0.918
+    },
+    {
+      "word": "AI",
+      "start": 3.05,
+      "end": 3.23,
+      "probability": 0.958
+    },
+    {
+      "word": "tools",
+      "start": 3.23,
+      "end": 3.71,
+      "probability": 0.811
+    },
+    {
+      "word": "that",
+      "start": 3.71,
+      "end": 4.0,
+      "probability": 0.849
+    },
+    {
+      "word": "could",
+      "start": 4.0,
+      "end": 4.12,
+      "probability": 0.837
+    },
+    {
+      "word": "both",
+      "start": 4.12,
+      "end": 4.28,
+      "probability": 0.805
+    },
+    {
+      "word": "save",
+      "start": 4.28,
+      "end": 4.5,
+      "probability": 0.983
+    },
+    {
+      "word": "you",
+      "start": 4.57,
+      "end": 4.77,
+      "probability": 0.954
+    },
+    {
+      "word": "time",
+      "start": 4.77,
+      "end": 4.98,
+      "probability": 0.977
+    },
+    {
+      "word": "and",
+      "start": 5.11,
+      "end": 5.43,
+      "probability": 0.97
+    },
+    {
+      "word": "money.",
+      "start": 5.67,
+      "end": 6.06,
+      "probability": 0.43
+    },
+    {
+      "word": "And",
+      "start": 6.1,
+      "end": 6.2,
+      "probability": 0.764
+    },
+    {
+      "word": "here",
+      "start": 6.2,
+      "end": 6.39,
+      "probability": 0.955
+    },
+    {
+      "word": "are",
+      "start": 6.39,
+      "end": 6.52,
+      "probability": 0.973
+    },
+    {
+      "word": "5",
+      "start": 6.59,
+      "end": 6.6,
+      "probability": 0.701
+    },
+    {
+      "word": "that",
+      "start": 6.67,
+      "end": 6.86,
+      "probability": 0.893
+    },
+    {
+      "word": "you",
+      "start": 6.86,
+      "end": 7.0,
+      "probability": 0.976
+    },
+    {
+      "word": "should",
+      "start": 7.0,
+      "end": 7.29,
+      "probability": 0.99
+    },
+    {
+      "word": "definitely",
+      "start": 7.29,
+      "end": 7.77,
+      "probability": 0.807
+    },
+    {
+      "word": "check",
+      "start": 7.77,
+      "end": 7.98,
+      "probability": 0.914
+    },
+    {
+      "word": "out.",
+      "start": 8.1,
+      "end": 8.44,
+      "probability": 0.895
+    },
+    {
+      "word": "First",
+      "start": 8.49,
+      "end": 8.75,
+      "probability": 0.8
+    },
+    {
+      "word": "is",
+      "start": 8.75,
+      "end": 8.85,
+      "probability": 0.945
+    },
+    {
+      "word": "Pomelli.",
+      "start": 9.05,
+      "end": 9.44,
+      "probability": 0.404
+    },
+    {
+      "word": "Just",
+      "start": 9.49,
+      "end": 9.65,
+      "probability": 0.969
+    },
+    {
+      "word": "paste",
+      "start": 9.66,
+      "end": 9.9,
+      "probability": 0.983
+    },
+    {
+      "word": "your",
+      "start": 10.05,
+      "end": 10.15,
+      "probability": 0.964
+    },
+    {
+      "word": "website",
+      "start": 10.15,
+      "end": 10.49,
+      "probability": 0.971
+    },
+    {
+      "word": "link",
+      "start": 10.57,
+      "end": 10.73,
+      "probability": 0.987
+    },
+    {
+      "word": "and",
+      "start": 10.75,
+      "end": 10.92,
+      "probability": 0.929
+    },
+    {
+      "word": "it",
+      "start": 10.92,
+      "end": 10.99,
+      "probability": 0.983
+    },
+    {
+      "word": "generates",
+      "start": 11.05,
+      "end": 11.53,
+      "probability": 0.659
+    },
+    {
+      "word": "the",
+      "start": 11.53,
+      "end": 11.69,
+      "probability": 0.852
+    },
+    {
+      "word": "social",
+      "start": 11.69,
+      "end": 12.02,
+      "probability": 0.954
+    },
+    {
+      "word": "media",
+      "start": 12.02,
+      "end": 12.29,
+      "probability": 0.991
+    },
+    {
+      "word": "content",
+      "start": 12.29,
+      "end": 12.68,
+      "probability": 0.985
+    },
+    {
+      "word": "and",
+      "start": 12.68,
+      "end": 12.84,
+      "probability": 0.948
+    },
+    {
+      "word": "marketing",
+      "start": 12.84,
+      "end": 13.3,
+      "probability": 0.986
+    },
+    {
+      "word": "ideas",
+      "start": 13.42,
+      "end": 13.68,
+      "probability": 0.982
+    },
+    {
+      "word": "for",
+      "start": 13.73,
+      "end": 13.88,
+      "probability": 0.976
+    },
+    {
+      "word": "your",
+      "start": 13.88,
+      "end": 14.13,
+      "probability": 0.969
+    },
+    {
+      "word": "brand.",
+      "start": 14.29,
+      "end": 14.68,
+      "probability": 0.973
+    },
+    {
+      "word": "Next",
+      "start": 14.73,
+      "end": 14.94,
+      "probability": 0.996
+    },
+    {
+      "word": "is",
+      "start": 14.94,
+      "end": 15.07,
+      "probability": 0.98
+    },
+    {
+      "word": "stitch.",
+      "start": 15.29,
+      "end": 15.68,
+      "probability": 0.547
+    },
+    {
+      "word": "Describe",
+      "start": 15.73,
+      "end": 16.12,
+      "probability": 0.932
+    },
+    {
+      "word": "the",
+      "start": 16.21,
+      "end": 16.22,
+      "probability": 0.995
+    },
+    {
+      "word": "app",
+      "start": 16.29,
+      "end": 16.44,
+      "probability": 0.715
+    },
+    {
+      "word": "or",
+      "start": 16.46,
+      "end": 16.52,
+      "probability": 0.983
+    },
+    {
+      "word": "website",
+      "start": 16.59,
+      "end": 16.94,
+      "probability": 0.984
+    },
+    {
+      "word": "you",
+      "start": 16.94,
+      "end": 17.1,
+      "probability": 0.972
+    },
+    {
+      "word": "have",
+      "start": 17.1,
+      "end": 17.32,
+      "probability": 0.998
+    },
+    {
+      "word": "in",
+      "start": 17.32,
+      "end": 17.42,
+      "probability": 0.995
+    },
+    {
+      "word": "mind",
+      "start": 17.49,
+      "end": 17.6,
+      "probability": 0.994
+    },
+    {
+      "word": "and",
+      "start": 17.72,
+      "end": 17.81,
+      "probability": 0.921
+    },
+    {
+      "word": "it",
+      "start": 17.81,
+      "end": 17.92,
+      "probability": 0.989
+    },
+    {
+      "word": "will",
+      "start": 17.92,
+      "end": 18.14,
+      "probability": 0.976
+    },
+    {
+      "word": "turn",
+      "start": 18.14,
+      "end": 18.35,
+      "probability": 0.993
+    },
+    {
+      "word": "your",
+      "start": 18.43,
+      "end": 18.58,
+      "probability": 0.99
+    },
+    {
+      "word": "idea",
+      "start": 18.58,
+      "end": 18.8,
+      "probability": 0.944
+    },
+    {
+      "word": "into",
+      "start": 18.8,
+      "end": 18.93,
+      "probability": 0.983
+    },
+    {
+      "word": "a",
+      "start": 19.05,
+      "end": 19.07,
+      "probability": 0.974
+    },
+    {
+      "word": "complete",
+      "start": 19.07,
+      "end": 19.55,
+      "probability": 0.998
+    },
+    {
+      "word": "interface",
+      "start": 19.88,
+      "end": 20.33,
+      "probability": 0.946
+    },
+    {
+      "word": "design.",
+      "start": 20.33,
+      "end": 21.04,
+      "probability": 0.965
+    },
+    {
+      "word": "Then",
+      "start": 21.09,
+      "end": 21.24,
+      "probability": 0.995
+    },
+    {
+      "word": "there's",
+      "start": 21.25,
+      "end": 21.58,
+      "probability": 0.879
+    },
+    {
+      "word": "Opal.",
+      "start": 21.65,
+      "end": 22.04,
+      "probability": 0.576
+    },
+    {
+      "word": "Instead",
+      "start": 22.09,
+      "end": 22.46,
+      "probability": 0.992
+    },
+    {
+      "word": "of",
+      "start": 22.56,
+      "end": 22.58,
+      "probability": 0.999
+    },
+    {
+      "word": "manually",
+      "start": 22.65,
+      "end": 23.08,
+      "probability": 0.995
+    },
+    {
+      "word": "creating",
+      "start": 23.08,
+      "end": 23.57,
+      "probability": 0.983
+    },
+    {
+      "word": "complicated",
+      "start": 23.57,
+      "end": 24.24,
+      "probability": 0.992
+    },
+    {
+      "word": "automations,",
+      "start": 24.24,
+      "end": 25.05,
+      "probability": 0.814
+    },
+    {
+      "word": "just",
+      "start": 25.05,
+      "end": 25.29,
+      "probability": 0.967
+    },
+    {
+      "word": "describe",
+      "start": 25.29,
+      "end": 25.75,
+      "probability": 0.991
+    },
+    {
+      "word": "what",
+      "start": 25.78,
+      "end": 25.92,
+      "probability": 0.995
+    },
+    {
+      "word": "you",
+      "start": 26.02,
+      "end": 26.2,
+      "probability": 0.994
+    },
+    {
+      "word": "want",
+      "start": 26.2,
+      "end": 26.52,
+      "probability": 0.998
+    },
+    {
+      "word": "and",
+      "start": 26.52,
+      "end": 26.68,
+      "probability": 0.948
+    },
+    {
+      "word": "it",
+      "start": 26.68,
+      "end": 26.69,
+      "probability": 0.966
+    },
+    {
+      "word": "will",
+      "start": 26.79,
+      "end": 26.95,
+      "probability": 0.987
+    },
+    {
+      "word": "build",
+      "start": 26.95,
+      "end": 27.18,
+      "probability": 0.975
+    },
+    {
+      "word": "a",
+      "start": 27.19,
+      "end": 27.23,
+      "probability": 0.792
+    },
+    {
+      "word": "workflow",
+      "start": 27.23,
+      "end": 27.65,
+      "probability": 0.982
+    },
+    {
+      "word": "for",
+      "start": 27.71,
+      "end": 27.83,
+      "probability": 0.991
+    },
+    {
+      "word": "you.",
+      "start": 27.83,
+      "end": 28.18,
+      "probability": 0.995
+    },
+    {
+      "word": "Google",
+      "start": 28.23,
+      "end": 28.57,
+      "probability": 0.914
+    },
+    {
+      "word": "Spark",
+      "start": 28.79,
+      "end": 28.89,
+      "probability": 0.786
+    },
+    {
+      "word": "works",
+      "start": 28.96,
+      "end": 29.23,
+      "probability": 0.933
+    },
+    {
+      "word": "like",
+      "start": 29.23,
+      "end": 29.47,
+      "probability": 0.951
+    },
+    {
+      "word": "a",
+      "start": 29.5,
+      "end": 29.55,
+      "probability": 0.972
+    },
+    {
+      "word": "personal",
+      "start": 29.55,
+      "end": 30.07,
+      "probability": 0.972
+    },
+    {
+      "word": "AI",
+      "start": 30.07,
+      "end": 30.1,
+      "probability": 0.974
+    },
+    {
+      "word": "assistant",
+      "start": 30.22,
+      "end": 30.79,
+      "probability": 0.88
+    },
+    {
+      "word": "that",
+      "start": 30.79,
+      "end": 31.05,
+      "probability": 0.975
+    },
+    {
+      "word": "can",
+      "start": 31.05,
+      "end": 31.24,
+      "probability": 0.993
+    },
+    {
+      "word": "handle",
+      "start": 31.24,
+      "end": 31.63,
+      "probability": 0.971
+    },
+    {
+      "word": "tasks",
+      "start": 31.63,
+      "end": 31.89,
+      "probability": 0.988
+    },
+    {
+      "word": "in",
+      "start": 31.95,
+      "end": 32.06,
+      "probability": 0.99
+    },
+    {
+      "word": "the",
+      "start": 32.16,
+      "end": 32.23,
+      "probability": 0.985
+    },
+    {
+      "word": "background",
+      "start": 32.3,
+      "end": 33.02,
+      "probability": 0.987
+    },
+    {
+      "word": "while",
+      "start": 33.02,
+      "end": 33.12,
+      "probability": 0.919
+    },
+    {
+      "word": "you",
+      "start": 33.17,
+      "end": 33.32,
+      "probability": 0.995
+    },
+    {
+      "word": "focus",
+      "start": 33.37,
+      "end": 33.67,
+      "probability": 0.99
+    },
+    {
+      "word": "on",
+      "start": 33.73,
+      "end": 33.81,
+      "probability": 0.994
+    },
+    {
+      "word": "other",
+      "start": 33.81,
+      "end": 34.15,
+      "probability": 0.974
+    },
+    {
+      "word": "things.",
+      "start": 34.15,
+      "end": 34.8,
+      "probability": 0.962
+    },
+    {
+      "word": "And",
+      "start": 34.81,
+      "end": 34.93,
+      "probability": 0.983
+    },
+    {
+      "word": "finally,",
+      "start": 34.93,
+      "end": 35.33,
+      "probability": 0.763
+    },
+    {
+      "word": "Mixboard.",
+      "start": 35.41,
+      "end": 35.8,
+      "probability": 0.744
+    },
+    {
+      "word": "You",
+      "start": 35.85,
+      "end": 35.99,
+      "probability": 0.961
+    },
+    {
+      "word": "can",
+      "start": 35.99,
+      "end": 36.18,
+      "probability": 0.996
+    },
+    {
+      "word": "generate",
+      "start": 36.41,
+      "end": 36.64,
+      "probability": 1.0
+    },
+    {
+      "word": "images,",
+      "start": 36.71,
+      "end": 37.19,
+      "probability": 0.987
+    },
+    {
+      "word": "experiment",
+      "start": 37.19,
+      "end": 37.72,
+      "probability": 0.983
+    },
+    {
+      "word": "with",
+      "start": 37.84,
+      "end": 38.08,
+      "probability": 0.994
+    },
+    {
+      "word": "different",
+      "start": 38.08,
+      "end": 38.66,
+      "probability": 0.991
+    },
+    {
+      "word": "ideas",
+      "start": 38.66,
+      "end": 38.98,
+      "probability": 0.997
+    },
+    {
+      "word": "and",
+      "start": 38.98,
+      "end": 39.05,
+      "probability": 0.768
+    },
+    {
+      "word": "create",
+      "start": 39.17,
+      "end": 39.52,
+      "probability": 0.968
+    },
+    {
+      "word": "creative",
+      "start": 39.57,
+      "end": 40.06,
+      "probability": 0.985
+    },
+    {
+      "word": "mood",
+      "start": 40.06,
+      "end": 40.3,
+      "probability": 0.682
+    },
+    {
+      "word": "boards",
+      "start": 40.37,
+      "end": 40.78,
+      "probability": 0.749
+    },
+    {
+      "word": "all",
+      "start": 40.79,
+      "end": 41.0,
+      "probability": 0.848
+    },
+    {
+      "word": "in",
+      "start": 41.05,
+      "end": 41.17,
+      "probability": 0.996
+    },
+    {
+      "word": "one",
+      "start": 41.17,
+      "end": 41.42,
+      "probability": 0.979
+    },
+    {
+      "word": "place.",
+      "start": 41.61,
+      "end": 42.16,
+      "probability": 0.955
+    },
+    {
+      "word": "And",
+      "start": 42.21,
+      "end": 42.35,
+      "probability": 0.98
+    },
+    {
+      "word": "these",
+      "start": 42.35,
+      "end": 42.57,
+      "probability": 0.959
+    },
+    {
+      "word": "are",
+      "start": 42.77,
+      "end": 42.86,
+      "probability": 0.998
+    },
+    {
+      "word": "just",
+      "start": 42.86,
+      "end": 43.12,
+      "probability": 0.991
+    },
+    {
+      "word": "5",
+      "start": 43.12,
+      "end": 43.31,
+      "probability": 0.885
+    },
+    {
+      "word": "of",
+      "start": 43.31,
+      "end": 43.44,
+      "probability": 0.99
+    },
+    {
+      "word": "the",
+      "start": 43.44,
+      "end": 43.63,
+      "probability": 0.984
+    },
+    {
+      "word": "many",
+      "start": 43.63,
+      "end": 43.89,
+      "probability": 0.988
+    },
+    {
+      "word": "tools",
+      "start": 43.89,
+      "end": 44.21,
+      "probability": 0.988
+    },
+    {
+      "word": "Google",
+      "start": 44.21,
+      "end": 44.6,
+      "probability": 0.955
+    },
+    {
+      "word": "has",
+      "start": 44.6,
+      "end": 44.79,
+      "probability": 0.993
+    },
+    {
+      "word": "to",
+      "start": 44.79,
+      "end": 44.92,
+      "probability": 0.999
+    },
+    {
+      "word": "offer.",
+      "start": 44.92,
+      "end": 45.41,
+      "probability": 0.975
+    }
+  ],
+  "proposed_cuts": [],
+  "speech_rate_wpm": 197.5
+}

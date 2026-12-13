@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VIRALFRAME AI — Autonomous Creative Studio</title>
+  <style>
+    :root {
+      --bg: #08090e;
+      --panel: #10121a;
+      --panel-2: #161924;
+      --border: rgba(255,255,255,0.08);
+      --text: #f1f3f8;
+      --muted: #8b92a8;
+      --accent: #4b9dfb;
+      --crimson: #e03a3e;
+      --emerald: #10b981;
+      --amber: #d0ad3e;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+      display: flex;
+      min-height: 100vh;
+      font-size: 14px;
+    }
+    aside {
+      width: 256px;
+      background: var(--panel);
+      border-right: 1px solid var(--border);
+      padding: 20px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      flex-shrink: 0;
+    }
+    .brand {
+      padding: 6px 12px 18px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 10px;
+    }
+    .brand h1 { font-size: 15px; font-weight: 800; letter-spacing: 0.06em; }
+    .brand span { font-size: 11px; color: var(--accent); letter-spacing: 0.08em; text-transform: uppercase; }
+    .nav-btn {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 9px 12px;
+      border-radius: 8px;
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      cursor: pointer;
+      text-align: left;
+      font-size: 13px;
+      font-weight: 500;
+      transition: all 0.15s;
+    }
+    .nav-btn:hover { background: rgba(255,255,255,0.04); color: var(--text); }
+    .nav-btn.active { background: rgba(75,157,251,0.14); color: var(--accent); font-weight: 600; }
+    .nav-num { font-family: monospace; font-size: 11px; opacity: 0.6; width: 20px; }
+    main { flex: 1; padding: 28px 34px; overflow-y: auto; max-width: 1400px; }
+    .header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; }
+    .header h2 { font-size: 22px; font-weight: 700; letter-spacing: -0.02em; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 24px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 20px;
+    }
+    .stat-label { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; }
+    .stat-val { font-size: 28px; font-weight: 800; margin-top: 6px; }
+    .btn {
+      background: var(--accent);
+      color: #050811;
+      border: none;
+      border-radius: 8px;
+      padding: 9px 16px;
+      font-weight: 700;
+      cursor: pointer;
+      font-size: 13px;
+    }
+    .btn:hover { opacity: 0.92; }
+    .btn-ghost {
+      background: var(--panel-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 99px;
+      font-size: 11px;
+      font-weight: 600;
+      background: rgba(75,157,251,0.14);
+      color: var(--accent);
+    }
+    .badge.ok { background: rgba(16,185,129,0.15); color: var(--emerald); }
+    .badge.red { background: rgba(224,58,62,0.16); color: var(--crimson); }
+    .section { display: none; }
+    .section.active { display: block; }
+    .ref-img { width: 100%; height: 220px; object-fit: cover; border-radius: 10px; margin-bottom: 10px; background: #000; }
+    .timeline-track {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding: 12px 0;
+    }
+    .tl-block {
+      min-width: 170px;
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--accent);
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+    select, input {
+      width: 100%;
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 10px 12px;
+      border-radius: 8px;
+      margin-top: 6px;
+      margin-bottom: 14px;
+    }
+    pre {
+      background: #06070b;
+      border: 1px solid var(--border);
+      padding: 14px;
+      border-radius: 10px;
+      overflow-x: auto;
+      font-size: 12px;
+      color: #c7d2fe;
+      max-height: 440px;
+    }
+  </style>
+</head>
+<body>
+  <aside>
+    <div class="brand">
+      <h1>VIRALFRAME AI</h1>
+      <span>Autonomous Studio v2.0</span>
+    </div>
+    <button class="nav-btn active" onclick="showTab('overview', this)"><span class="nav-num">01</span>Studio Overview</button>
+    <button class="nav-btn" onclick="showTab('new-project', this)"><span class="nav-num">02</span>New Project</button>
+    <button class="nav-btn" onclick="showTab('videos', this)"><span class="nav-num">03</span>Video Library</button>
+    <button class="nav-btn" onclick="showTab('references', this)"><span class="nav-num">04</span>Reference Intelligence</button>
+    <button class="nav-btn" onclick="showTab('director', this)"><span class="nav-num">05</span>Creative Director</button>
+    <button class="nav-btn" onclick="showTab('presets', this)"><span class="nav-num">06</span>Motion Graphics Library</button>
+    <button class="nav-btn" onclick="showTab('assets', this)"><span class="nav-num">07</span>Asset Library</button>
+    <button class="nav-btn" onclick="showTab('timeline', this)"><span class="nav-num">08</span>Timeline &amp; Editing Plan</button>
+    <button class="nav-btn" onclick="showTab('audio', this)"><span class="nav-num">09</span>Audio Studio</button>
+    <button class="nav-btn" onclick="showTab('queue', this)"><span class="nav-num">10</span>Rendering Queue</button>
+    <button class="nav-btn" onclick="showTab('qc', this)"><span class="nav-num">11</span>Quality Control</button>
+    <button class="nav-btn" onclick="showTab('exports', this)"><span class="nav-num">12</span>Export History</button>
+    <button class="nav-btn" onclick="showTab('settings', this)"><span class="nav-num">13</span>Settings</button>
+  </aside>
+
+  <main>
+    <section id="overview" class="section active">
+      <div class="header">
+        <h2>Studio Overview</h2>
+        <button class="btn" onclick="refreshAll()">Sync Workspace</button>
+      </div>
+      <div class="grid-4">
+        <div class="card"><div class="stat-label">Videos Detected</div><div class="stat-val" id="ov-videos">0</div></div>
+        <div class="card"><div class="stat-label">Completed Reels</div><div class="stat-val" id="ov-exports">0</div></div>
+        <div class="card"><div class="stat-label">Pinterest Refs</div><div class="stat-val" id="ov-refs">0/6</div></div>
+        <div class="card"><div class="stat-label">Recent Projects</div><div class="stat-val" id="ov-projects">0</div></div>
+      </div>
+      <div class="card">
+        <h3 style="margin-bottom:12px;">Recent Productions</h3>
+        <div id="recent-projects-list" style="color:var(--muted);">No rendered projects yet.</div>
+      </div>
+    </section>
+
+    <section id="new-project" class="section">
+      <div class="header"><h2>New Autonomous Production</h2></div>
+      <div class="card" style="max-width:620px;">
+        <label>Source Footage (from Videos folder)</label>
+        <select id="np-video"></select>
+        <label>Creative Direction Profile</label>
+        <select id="np-profile">
+          <option value="autonomous">Autonomous (AI Creative Director)</option>
+          <option value="FUTURISTIC_TECHNOLOGY">A. Futuristic Technology</option>
+          <option value="EDITORIAL_TYPOGRAPHY">B. Editorial Typography</option>
+          <option value="CINEMATIC_EXPLAINER">C. Cinematic Explainer</option>
+          <option value="MINIMAL_PREMIUM">D. Minimal Premium</option>
+          <option value="HIGH_ENERGY_CREATOR">E. High-Energy Creator</option>
+          <option value="DATA_AND_EDUCATION">F. Data and Education</option>
+        </select>
+        <label>Editing Intensity</label>
+        <select id="np-intensity">
+          <option value="balanced">Balanced (Recommended)</option>
+          <option value="minimal">Minimal Premium</option>
+          <option value="maximum">Maximum Motion</option>
+        </select>
+        <label>Output Resolution</label>
+        <select id="np-res">
+          <option value="1080x1920">1080 × 1920 (9:16 Reels / Shorts)</option>
+          <option value="2160x3840">2160 × 3840 (4K Vertical)</option>
+        </select>
+        <button class="btn" onclick="startRender()">Launch Autonomous Pipeline</button>
+        <div id="np-status" style="margin-top:12px;color:var(--accent);"></div>
+      </div>
+    </section>
+
+    <section id="videos" class="section">
+      <div class="header"><h2>Video Library</h2></div>
+      <div id="videos-list" class="grid-3"></div>
+    </section>
+
+    <section id="references" class="section">
+      <div class="header"><h2>Reference Intelligence (Pinterest Visual DNA)</h2></div>
+      <div id="refs-grid" class="grid-3"></div>
+      <div class="card" style="margin-top:20px;">
+        <h3 style="margin-bottom:10px;">Master Style Bible</h3>
+        <pre id="style-bible-pre"></pre>
+      </div>
+    </section>
+
+    <section id="director" class="section">
+      <div class="header"><h2>Creative Director Decisions</h2></div>
+      <div class="card"><pre id="director-json">Select or render a project to inspect Creative Director decisions.</pre></div>
+    </section>
+
+    <section id="presets" class="section">
+      <div class="header"><h2>Motion Graphics Preset Library</h2></div>
+      <div class="grid-3">
+        <div class="card"><span class="badge">Typography</span><h3 style="margin:8px 0;">kinetic_pyramid_stack</h3><p style="color:var(--muted);">Tightly stacked 0.84 leading vertical word block with 1.6× spring-overshoot punchline.</p></div>
+        <div class="card"><span class="badge">Typography</span><h3 style="margin:8px 0;">editorial_sans_serif_mix</h3><p style="color:var(--muted);">Geometric bold sans paired with italic serif contrast and animated o─── HUD rule.</p></div>
+        <div class="card"><span class="badge">Typography</span><h3 style="margin:8px 0;">hook_dual_slant</h3><p style="color:var(--muted);">Two-line all-caps italic hook with crimson/cyan accent + white glow.</p></div>
+        <div class="card"><span class="badge ok">3D / Three.js</span><h3 style="margin:8px 0;">abstract_neural_network</h3><p style="color:var(--muted);">Deterministic WebGL 3D icosahedron lattice + orbiting nodes in safe zone.</p></div>
+        <div class="card"><span class="badge ok">3D / Three.js</span><h3 style="margin:8px 0;">floating_ui_hologram</h3><p style="color:var(--muted);">Dual holographic torus rings + octahedron core synced to frame clock.</p></div>
+        <div class="card"><span class="badge">Particles</span><h3 style="margin:8px 0;">digital_nodes / bokeh_dust</h3><p style="color:var(--muted);">Face-zone-aware particle field avoiding center facial region.</p></div>
+      </div>
+    </section>
+
+    <section id="assets" class="section">
+      <div class="header"><h2>Asset Library &amp; Procedural Generators</h2></div>
+      <div class="card"><p style="color:var(--muted);">Procedural 3D WebGL meshes, SVG HUD infographics, and synthesized WAV SFX are generated deterministically per project.</p></div>
+    </section>
+
+    <section id="timeline" class="section">
+      <div class="header"><h2>Timeline &amp; Editing Plan</h2></div>
+      <div class="card">
+        <div class="timeline-track" id="timeline-track">No active timeline loaded.</div>
+      </div>
+    </section>
+
+    <section id="audio" class="section">
+      <div class="header"><h2>Audio Studio</h2></div>
+      <div class="card">
+        <p style="color:var(--muted);">FFmpeg Mastering Chain: Highpass 80Hz → FFT Denoise → Compressor (3:1) → EBU R128 Loudnorm (-14 LUFS) + Procedural SFX (-16 dB ducked).</p>
+      </div>
+    </section>
+
+    <section id="queue" class="section">
+      <div class="header"><h2>Rendering Queue</h2></div>
+      <div class="card" id="jobs-list">No jobs queued.</div>
+    </section>
+
+    <section id="qc" class="section">
+      <div class="header"><h2>Autonomous Quality Control</h2></div>
+      <div class="card"><pre id="qc-json">No QC report loaded yet.</pre></div>
+    </section>
+
+    <section id="exports" class="section">
+      <div class="header"><h2>Export History</h2></div>
+      <div id="exports-list" class="grid-3"></div>
+    </section>
+
+    <section id="settings" class="section">
+      <div class="header"><h2>Studio Settings</h2></div>
+      <div class="card" style="max-width:560px;">
+        <p style="color:var(--muted);line-height:1.6;">
+          <strong>Speech Engine:</strong> local whisper-cli (ggml-small.en.bin)<br/>
+          <strong>3D &amp; Motion:</strong> Remotion 4 + Three.js + GSAP<br/>
+          <strong>Video Encoder:</strong> FFmpeg H.264 / AAC 48kHz<br/>
+          <strong>Face Protection:</strong> MediaPipe / OpenCV Haar Safe-Zone Clamping
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    function showTab(id, btn) {
+      document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+      document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+      if (btn) btn.classList.add('active');
+    }
+
+    async function loadProject(pid) {
+      const res = await fetch(`/api/projects/${pid}`);
+      const data = await res.json();
+      document.getElementById('director-json').textContent = JSON.stringify(data.editing_plan, null, 2);
+      document.getElementById('qc-json').textContent = JSON.stringify(data.qc_report, null, 2);
+      const track = document.getElementById('timeline-track');
+      const scenes = data.editing_plan?.scenes || [];
+      track.innerHTML = scenes.map(s => `
+        <div class="tl-block">
+          <div style="font-size:11px;color:var(--accent);font-weight:700;">${s.start.toFixed(1)}s – ${s.end.toFixed(1)}s · ${s.type}</div>
+          <div style="margin:6px 0;font-weight:600;">${s.spoken_content}</div>
+          <div style="font-size:11px;color:var(--muted);">Typo: ${s.typography.preset}<br/>Cam: ${s.camera.movement}<br/>3D/Vis: ${(s.visuals||[]).map(v=>v.concept||v.style).join(', ') || 'clean'}</div>
+        </div>
+      `).join('') || 'No scenes.';
+    }
+
+    async function refreshAll() {
+      const [ov, vids, refs, exps] = await Promise.all([
+        fetch('/api/overview').then(r => r.json()),
+        fetch('/api/videos').then(r => r.json()),
+        fetch('/api/references').then(r => r.json()),
+        fetch('/api/exports').then(r => r.json()),
+      ]);
+      document.getElementById('ov-videos').textContent = ov.videos_count;
+      document.getElementById('ov-exports').textContent = ov.exports_count;
+      document.getElementById('ov-refs').textContent = `${ov.accessible_references}/${ov.references_count}`;
+      document.getElementById('ov-projects').textContent = ov.projects_count;
+
+      const projHtml = (ov.recent_projects || []).map(p => `
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid var(--border);">
+          <div>
+            <strong>${p.project_id}</strong>
+            <span class="badge ${p.qc_passed ? 'ok' : 'red'}" style="margin-left:8px;">QC ${p.qc_score}/100</span>
+            <div style="font-size:12px;color:var(--muted);">${p.creative_profile?.name || ''} · ${p.scenes_count} scenes · ${p.duration}s</div>
+          </div>
+          <button class="btn btn-ghost" onclick="loadProject('${p.project_id}');showTab('timeline')">Inspect</button>
+        </div>
+      `).join('');
+      document.getElementById('recent-projects-list').innerHTML = projHtml || 'No projects yet.';
+      if (ov.recent_projects?.length) loadProject(ov.recent_projects[0].project_id);
+
+      const sel = document.getElementById('np-video');
+      sel.innerHTML = vids.map(v => `<option value="${v.path}">${v.name} (${v.size_mb} MB)</option>`).join('') || '<option value="">No videos in videos/ folder</option>';
+
+      document.getElementById('videos-list').innerHTML = vids.map(v => `
+        <div class="card"><strong>${v.name}</strong><div style="color:var(--muted);margin-top:6px;">${v.size_mb} MB · ${v.folder}</div></div>
+      `).join('') || '<div class="card">Place talking-head videos in the <code>videos/</code> folder.</div>';
+
+      document.getElementById('refs-grid').innerHTML = (refs.manifest || []).map(r => `
+        <div class="card">
+          ${r.local_thumbnail_path ? `<img class="ref-img" src="/${r.local_thumbnail_path}" alt="${r.id}"/>` : ''}
+          <span class="badge ${r.accessible ? 'ok' : 'red'}">${r.id} · ${r.accessible ? 'Accessible' : 'Blocked'}</span>
+          <div style="font-weight:600;margin-top:8px;">${r.title || r.short_url}</div>
+        </div>
+      `).join('');
+      document.getElementById('style-bible-pre').textContent = refs.style_bible || '';
+
+      document.getElementById('exports-list').innerHTML = exps.map(e => `
+        <div class="card">
+          <video src="${e.url}" controls style="width:100%;border-radius:10px;max-height:360px;background:#000;"></video>
+          <div style="font-weight:700;margin-top:10px;">${e.name}</div>
+          <div style="color:var(--muted);font-size:12px;">${e.size_mb} MB</div>
+        </div>
+      `).join('') || '<div class="card">No exported reels yet.</div>';
+    }
+
+    async function startRender() {
+      const video_path = document.getElementById('np-video').value;
+      if (!video_path) return alert('No video selected.');
+      const res = await fetch('/api/render', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          video_path,
+          creative_profile: document.getElementById('np-profile').value,
+          intensity: document.getElementById('np-intensity').value,
+          output_resolution: document.getElementById('np-res').value,
+        })
+      });
+      const job = await res.json();
+      document.getElementById('np-status').textContent = `Job ${job.job_id} queued! Check Rendering Queue.`;
+    }
+
+    refreshAll();
+  </script>
+</body>
+</html>

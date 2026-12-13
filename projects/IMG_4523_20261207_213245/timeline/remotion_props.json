@@ -1,0 +1,2034 @@
+{
+  "plan": {
+    "schema_version": "2.0",
+    "project_id": "IMG_4523_20261207_213245",
+    "source_video": "/Users/oswaldo/Documents/AI_WORKFLOW_REELS/renderer/public/source_video.mp4",
+    "duration": 42.75,
+    "output_spec": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "codec": "h264",
+      "aspect_ratio": "9:16"
+    },
+    "creative_profile": {
+      "id": "FUTURISTIC_TECHNOLOGY",
+      "name": "Futuristic Technology",
+      "palette": {
+        "bg": "#060913",
+        "primary": "#F3F2F1",
+        "accent": "#4B9DFB",
+        "secondary": "#00E5FF"
+      },
+      "particles": "digital_nodes"
+    },
+    "face_protection": {
+      "cx": 0.5,
+      "cy": 0.35,
+      "x": 0.3,
+      "y": 0.18,
+      "w": 0.4,
+      "h": 0.35
+    },
+    "recommended_crop": {
+      "target_aspect": "9:16",
+      "focus_x": 0.5,
+      "focus_y": 0.4,
+      "strategy": "center_crop"
+    },
+    "proposed_cuts": [],
+    "scenes": [
+      {
+        "scene_id": "scene_001",
+        "start": 0.5,
+        "end": 2.64,
+        "duration": 2.14,
+        "type": "hook",
+        "spoken_content": "Imagine having one website that can almost",
+        "creative_direction": "futuristic_technology",
+        "clean_breathing_room": false,
+        "camera": {
+          "movement": "snappy_push_in",
+          "zoom_range": [
+            1.0,
+            1.14
+          ]
+        },
+        "typography": {
+          "preset": "kinetic_pyramid_stack",
+          "text": "Imagine having one website that can almost",
+          "emphasis": [
+            "Imagine",
+            "website"
+          ],
+          "words": [
+            {
+              "word": "Imagine",
+              "start": 0.5,
+              "end": 0.6,
+              "probability": 0.725
+            },
+            {
+              "word": "having",
+              "start": 0.6,
+              "end": 1.08,
+              "probability": 0.965
+            },
+            {
+              "word": "one",
+              "start": 1.19,
+              "end": 1.36,
+              "probability": 0.868
+            },
+            {
+              "word": "website",
+              "start": 1.39,
+              "end": 1.97,
+              "probability": 0.964
+            },
+            {
+              "word": "that",
+              "start": 2.09,
+              "end": 2.2,
+              "probability": 0.932
+            },
+            {
+              "word": "can",
+              "start": 2.2,
+              "end": 2.35,
+              "probability": 0.961
+            },
+            {
+              "word": "almost",
+              "start": 2.35,
+              "end": 2.64,
+              "probability": 0.957
+            }
+          ],
+          "anchor": "lower_chest_safe",
+          "protected_face_zone": {
+            "cx": 0.5,
+            "cy": 0.35,
+            "x": 0.3,
+            "y": 0.18,
+            "w": 0.4,
+            "h": 0.35
+          },
+          "colors": {
+            "bg": "#060913",
+            "primary": "#F3F2F1",
+            "accent": "#4B9DFB",
+            "secondary": "#00E5FF"
+          }
+        },
+        "visuals": [
+          {
+            "type": "ui_showcase",
+            "variant": "polaroid_stack_deal",
+            "placement": "upper_open"
+          },
+          {
+            "type": "particles",
+            "style": "digital_nodes",
+            "density": "low"
+          }
+        ],
+        "sound": {
+          "effects": [
+            "sub_impact"
+          ]
+        },
+        "transition": "none"
+      },
+      {
+        "scene_id": "scene_002",
+        "start": 2.67,
+        "end": 4.56,
+        "duration": 1.89,
+        "type": "introduction",
+        "spoken_content": "do everything you need to do with your file.",
+        "creative_direction": "futuristic_technology",
+        "clean_breathing_room": false,
+        "camera": {
+          "movement": "gentle_pull",
+          "zoom_range": [
+            1.07,
+            1.0
+          ]
+        },
+        "typography": {
+          "preset": "hud_callout_card",
+          "text": "do everything you need to do with your file.",
+          "emphasis": [
+            "everything",
+            "need"
+          ],
+          "words": [
+            {
+              "word": "do",
+              "start": 2.67,
+              "end": 2.75,
+              "probability": 0.985
+            },
+            {
+              "word": "everything",
+              "start": 2.76,
+              "end": 3.24,
+              "probability": 0.944
+            },
+            {
+              "word": "you",
+              "start": 3.24,
+              "end": 3.39,
+              "probability": 0.902
+            },
+            {
+              "word": "need",
+              "start": 3.39,
+              "end": 3.56,
+              "probability": 0.979
+            },
+            {
+              "word": "to",
+              "start": 3.64,
+              "end": 3.8,
+              "probability": 0.969
+            },
+            {
+              "word": "do",
+              "start": 3.8,
+              "end": 4.0,
+              "probability": 0.98
+            },
+            {
+              "word": "with",
+              "start": 4.0,
+              "end": 4.02,
+              "probability": 0.939
+            },
+            {
+              "word": "your",
+              "start": 4.02,
+              "end": 4.18,
+              "probability": 0.947
+            },
+            {
+              "word": "file.",
+              "start": 4.27,
+              "end": 4.56,
+              "probability": 0.672
+            }
+          ],
+          "anchor": "lower_chest_safe",
+          "protected_face_zone": {
+            "cx": 0.5,
+            "cy": 0.35,
+            "x": 0.3,
+            "y": 0.18,
+            "w": 0.4,
+            "h": 0.35
+          },
+          "colors": {
+            "bg": "#060913",
+            "primary": "#F3F2F1",
+            "accent": "#4B9DFB",
+            "secondary": "#00E5FF"
+          }
+        },
+        "visuals": [
+          {
+            "type": "ui_showcase",
+            "variant": "format_carousel_orbit",
+            "placement": "upper_open"
+          }
+        ],
+        "sound": {
+          "effects": []
+        },
+        "transition": "clean_cut"
+      },
+      {
+        "scene_id": "scene_003",
+        "start": 4.56,
+        "end": 5.56,
+        "duration": 1.0,
+        "type": "question",
+        "spoken_content": "Sounds crazy right?",
+        "creative_direction": "futuristic_technology",
+        "clean_breathing_room": false,
+        "camera": {
+          "movement": "gentle_push",
+          "zoom_range": [
+            1.0,
+            1.08
+          ]
+        },
+        "typography": {
+          "preset": "editorial_sans_serif_mix",
+          "text": "Sounds crazy right?",
+          "emphasis": [
+            "Sounds",
+            "crazy"
+          ],
+          "words": [
+            {
+              "word": "Sounds",
+              "start": 4.56,
+              "end": 4.87,
+              "probability": 0.9
+            },
+            {
+              "word": "crazy",
+              "start": 5.06,
+              "end": 5.13,
+              "probability": 0.987
+            },
+            {
+              "word": "right?",
+              "start": 5.13,
+              "end": 5.56,
+              "probability": 0.805
+            }
+          ],
+          "anchor": "lower_chest_safe",
+          "protected_face_zone": {
+            "cx": 0.5,
+            "cy": 0.35,
+            "x": 0.3,
+            "y": 0.18,
+            "w": 0.4,
+            "h": 0.35
+          },
+          "colors": {
+            "bg": "#060913",
+            "primary": "#F3F2F1",
+            "accent": "#4B9DFB",
+            "secondary": "#00E5FF"
+          }
+        },
+        "visuals": [
+          {
+            "type": "ui_showcase",
+            "variant": "glass_browser_hero",
+            "placement": "upper_open"
+          },
+          {
+            "type": "particles",
+            "style": "digital_nodes",
+            "density": "low"
+          }
+        ],
+        "sound": {
+          "effects": [
+            "soft_whoosh"
+          ]
+        },
+        "transition": "clean_cut"
+      },
+      {
+        "scene_id": "scene_004",
+        "start": 5.56,
+        "end": 9.0,
+        "duration": 3.44,
+        "type": "technical_concept",
+        "spoken_content": "But it's called toolchat and it's honestly a tool that you need to know about.",
+        "creative_direction": "futuristic_technology",
+        "clean_breathing_room": false,
+        "camera": {
+          "movement": "gentle_pull",
+          "zoom_range": [
+            1.07,
+            1.0
+          ]
+        },
+        "typography": {
+          "preset": "hud_callout_card",
+          "text": "But it's called toolchat and it's honestly a tool that you need to know about.",
+          "emphasis": [
+            "tool"
+          ],
+          "words": [
+            {
+              "word": "But",
+              "start": 5.56,
+              "end": 5.73,
+              "probability": 0.411
+            },
+            {
+              "word": "it's",
+              "start": 5.73,
+              "end": 5.95,
+              "probability": 0.768
+            },
+            {
+              "word": "called",
+              "start": 6.06,
+              "end": 6.3,
+              "probability": 0.981
+            },
+            {
+              "word": "toolchat",
+              "start": 6.3,
+              "end": 6.8,
+              "probability": 0.374
+            },
+            {
+              "word": "and",
+              "start": 6.8,
+              "end": 6.92,
+              "probability": 0.794
+            },
+            {
+              "word": "it's",
+              "start": 6.95,
+              "end": 7.11,
+              "probability": 0.909
+            },
+            {
+              "word": "honestly",
+              "start": 7.17,
+              "end": 7.53,
+              "probability": 0.973
+            },
+            {
+              "word": "a",
+              "start": 7.61,
+              "end": 7.61,
+              "probability": 0.966
+            },
+            {
+              "word": "tool",
+              "start": 7.65,
+              "end": 7.81,
+              "probability": 0.999
+            },
+            {
+              "word": "that",
+              "start": 7.81,
+              "end": 8.0,
+              "probability": 0.905
+            },
+            {
+              "word": "you",
+              "start": 8.0,
+              "end": 8.16,
+              "probability": 0.991
+            },
+            {
+              "word": "need",
+              "start": 8.16,
+              "end": 8.36,
+              "probability": 0.986
+            },
+            {
+              "word": "to",
+              "start": 8.36,
+              "end": 8.46,
+              "probability": 0.996
+            },
+            {
+              "word": "know",
+              "start": 8.46,
+              "end": 8.64,
+              "probability": 0.999
+            },
+            {
+              "word": "about.",
+              "start": 8.7,
+              "end": 9.0,
+              "probability": 0.944
+            }
+          ],
+          "anchor": "lower_chest_safe",
+          "protected_face_zone": {
+            "cx": 0.5,
+            "cy": 0.35,
+            "x": 0.3,
+            "y": 0.18,
+            "w": 0.4,
+            "h": 0.35
+          },
+          "colors": {
+            "bg": "#060913",
+            "primary": "#F3F2F1",
+            "accent": "#4B9DFB",
+            "secondary": "#00E5FF"
+          }
+        },
+        "visuals": [
+          {
+            "type": "ui_showcase",
+            "variant": "toolchart_brand_core",
+            "placement": "upper_open"
+          }
+        ],
+        "sound": {
+          "effects": []
+        },
+        "transition": "clean_cut"
+      },
+      {
+        "scene_id": "scene_005",
+        "start": 9.0,
+        "end": 11.2,
+        "duration": 2.2,
+        "type": "comparison",
+        "spoken_content": "Instead of switching between multiple websites to",
+        "creative_direction": "futuristic_technology",
+        "clean_breathing_room": false,
+        "camera": {
+          "movement": "gentle_push",
+          "zoom_range": [
+            1.0,
+            1.08
+          ]
+        },
+        "typography": {
+          "preset": "hud_callout_card",
+          "text": "Instead of switching between multiple websites to",
+          "emphasis": [
+            "switching",
+            "multiple"
+          ],
+          "words": [
+            {
+              "word": "Instead",
+              "start": 9.0,
+              "end": 9.36,
+              "probability": 0.996
+            },
+            {
+              "word": "of",
+              "start": 9.46,
+              "end": 9.46,
+              "probability": 0.999
+            },
+            {
+              "word": "switching",
+              "start": 9.51,
+              "end": 9.92,
+              "probability": 0.994
+            },
+            {
+              "word": "between",
+              "start": 9.92,
+              "end": 10.28,
+              "probability": 0.983
+            },
+            {
+              "word": "multiple",
+              "start": 10.28,
+              "end": 10.69,
+              "probability": 0.998
+            },
+            {
+              "word": "websites",
+              "start": 10.69,
+              "end": 11.1,
+              "probability": 0.984
+            },
+            {
+              "word": "to",
+              "start": 11.1,
+              "end": 11.2,
+              "probability": 0.99
+            }
+          ],
+          "anchor": "lower_chest_safe",
+          "protected_face_zone": {
+            "cx": 0.5,
+            "cy": 0.35,
+            "x": 0.3,
+            "y": 0.18,
+            "w": 0.4,
+            "h": 0.35
+          },
+          "colors": {
+            "bg": "#060913",
+            "primary": "#F3F2F1",
+            "accent": "#4B9DFB",
+            "secondary": "#00E5FF"
+          }
+        },
+        "visuals": [
+          {
+            "type": "ui_showcase",
+            "variant": "websites_collapse",
+            "placement": "upper_open"
+          },
+          {
+            "type": "particles",
+            "style": "digital_nodes",
+            "density": "low"
+          }
+        ],
+        "sound": {
+          "effects": [
+            "soft_whoosh"
+          ]
+        },
+        "transition": "zoom_match_cut"
+      },
+      {
+        "scene_id": "scene_006",
+        "start": 11.2,
+        "end": 12.98,
+        "duration": 1.78,
+        "type": "explanation",
+        "spoken_content": "edit your files, you can simply upload",
+        "creative_direction": "futuristic_technology",
+        "clean_breathing_room": true,
+        "camera": {
+          "movement": "gentle_pull",
+          "zoom_range": [
+            1.07,
+            1.0
+          ]
+        },
+        "typography": {
+          "preset": "whisper_defocus_word",
+          "text": "edit your files, you can simply upload",
+          "emphasis": [
+            "simply",
+            "upload"
+          ],
+          "words": [
+            {
+              "word": "edit",
+              "start": 11.2,
+              "end": 11.4,
+              "probability": 0.981
+            },
+            {
+              "word": "your",
+              "start": 11.4,
+              "end": 11.6,
+              "probability": 0.971
+            },
+            {
+              "word": "files,",
+              "start": 11.6,
+              "end": 12.02,
+              "probability": 0.781
+            },
+            {
+              "word": "you",
+              "start": 12.02,
+              "end": 12.17,
+              "probability": 0.883
+            },
+            {
+              "word": "can",
+              "start": 12.17,
+              "end": 12.32,
+              "probability": 0.975
+            },
+            {
+              "word": "simply",
+              "start": 12.32,
+              "end": 12.56,
+              "probability": 0.993
+            },
+            {
+              "word": "upload",
+              "start": 12.64,
+              "end": 12.98,
+              "probability": 0.996
+            }
+          ],
+          "anchor": "lower_chest_safe",
+          "protected_face_zone": {
+            "cx": 0.5,
+            "cy": 0.35,
+            "x": 0.3,
+            "y": 0.18,
+            "w": 0.4,
+            "h": 0.35
+          },
+          "colors": {
+            "bg": "#060913",
+            "primary": "#F3F2F1",
+            "accent": "#4B9DFB",
+            "secondary": "#00E5FF"
+          }
+        },
+        "visuals": [
+          {
+            "type": "ui_showcase",
+            "variant": "sticker_burst",
+            "placement": "upper_open"
+          }
+        ],
+        "sound": {
+          "effects": []
+        },
+        "transition": "clean_cut"
+      },
+      {
+        "scene_id": "scene_007",
+        "start": 12.98,
+        "end": 15.46,
+        "duration": 2.48,
+        "type": "question",
+        "spoken_content": "them on toolchat and prompt it what you want to do.",
+        "creative_direction": "futuristic_technology",
+        "clean_breathing_room": false,
+        "camera": {
+          "movement": "gentle_push",
+          "zoom_range": [
+            1.0,
+            1.08
+          ]
+        },
+        "typography": {
+          "preset": "editorial_sans_serif_mix",
+          "text": "them on toolchat and prompt it what you want to do.",
+          "emphasis": [
+            "prompt"
+          ],
+          "words": [
+            {
+              "word": "them",
+              "start": 12.98,
+              "end": 13.21,
+              "probability": 0.966
+            },
+            {
+              "word": "on",
+              "start": 13.21,
+              "end": 13.32,
+              "probability": 0.95
+            },
+            {
+              "word": "toolchat",
+              "start": 13.48,
+              "end": 13.72,
+              "probability": 0.841
+            },
+            {
+              "word": "and",
+              "start": 13.79,
+              "end": 13.95,
+              "probability": 0.984
+            },
+            {
+              "word": "prompt",
+              "start": 13.95,
+              "end": 14.29,
+              "probability": 0.791
+            },
+            {
+              "word": "it",
+              "start": 14.29,
+              "end": 14.38,
+              "probability": 0.86
+            },
+            {
+              "word": "what",
+              "start": 14.41,
+              "end": 14.52,
+              "probability": 0.973
+            },
+            {
+              "word": "you",
+              "start": 14.66,
+              "end": 14.8,
+              "probability": 0.993
+            },
+            {
+              "word": "want",
+              "start": 14.8,
+              "end": 14.95,
+              "probability": 0.993
+            },
+            {
+              "word": "to",
+              "start": 15.07,
+              "end": 15.14,
+              "probability": 0.98
+            },
+            {
+              "word": "do.",
+              "start": 15.14,
+              "end": 15.45,
+              "probability": 0.991
+            }
+          ],
+          "anchor": "lower_chest_safe",
+          "protected_face_zone": {
+            "cx": 0.5,
+            "cy": 0.35,
+            "x": 0.3,
+            "y": 0.18,
+            "w": 0.4,
+            "h": 0.35
+          },
+          "colors": {
+            "bg": "#060913",
+            "primary": "#F3F2F1",
+            "accent": "#4B9DFB",
+            "secondary": "#00E5FF"
+          }
+        },
+        "visuals": [
+          {
+            "type": "ui_showcase",
+            "variant": "prompt_wave_callout",
+            "placement": "upper_open"
+          },
+          {
+            "type": "particles",
+            "style": "digital_nodes",
+            "density": "low"
+          }
+        ],
+        "sound": {
+          "effects": [
+            "soft_whoosh"
+          ]
+        },
+        "transition": "clean_cut"
+      },
+      {
+        "scene_id": "scene_008",
+        "start": 15.46,
+        "end": 17.74,
+        "duration": 2.28,
+        "type": "explanation",
+        "spoken_content": "For example, you can upload multiple PDFs",
+        "creative_direction": "futuristic_technology",
+        "clean_breathing_room": false,
+        "camera": {
+          "movement": "gentle_pull",
+          "zoom_range": [
+            1.07,
+            1.0
+          ]
+        },
+        "typography": {
+          "preset": "hud_callout_card",
+          "text": "For example, you can upload multiple PDFs",
+          "emphasis": [
+            "multiple",
+            "example"
+          ],
+          "words": [
+            {
+              "word": "For",
+              "start": 15.46,
+              "end": 15.65,
+              "probability": 0.996
+            },
+            {
+              "word": "example,",
+              "start": 15.96,
+              "end": 16.2,
+              "probability": 0.853
+            },
+            {
+              "word": "you",
+              "start": 16.27,
+              "end": 16.41,
+              "probability": 0.991
+            },
+            {
+              "word": "can",
+              "start": 16.41,
+              "end": 16.55,
+              "probability": 0.998
+            },
+            {
+              "word": "upload",
+              "start": 16.64,
+              "end": 16.98,
+              "probability": 0.996
+            },
+            {
+              "word": "multiple",
+              "start": 16.98,
+              "end": 17.43,
+              "probability": 0.996
+            },
+            {
+              "word": "PDFs",
+              "start": 17.55,
+              "end": 17.74,
+              "probability": 0.864
+            }
+          ],
+          "anchor": "lower_chest_safe",
+          "protected_face_zone": {
+            "cx": 0.5,
+            "cy": 0.35,
+            "x": 0.3,
+            "y": 0.18,
+            "w": 0.4,
+            "h": 0.35
+          },
+          "colors": {
+            "bg": "#060913",
+            "primary": "#F3F2F1",
+            "accent": "#4B9DFB",
+            "secondary": "#00E5FF"
+          }
+        },
+        "visuals": [
+          {
+            "type": "ui_showcase",
+            "variant": "batch_pdf_grid",
+            "placement": "upper_open"
+          }
+        ],
+        "sound": {
+          "effects": []
+        },
+        "transition": "clean_cut"
+      },
+      {
+        "scene_id": "scene_009",
+        "start": 17.74,
+        "end": 20.06,
+        "duration": 2.32,
+        "type": "explanation",
+        "spoken_content": "and ask it to remove specific pages from it",
+        "creative_direction": "futuristic_technology",
+        "clean_breathing_room": true,
+        "camera": {
+          "movement": "gentle_push",
+          "zoom_range": [
+            1.0,
+            1.08
+          ]
+        },
+        "typography": {
+          "preset": "whisper_defocus_word",
+          "text": "and ask it to remove specific pages from it",
+          "emphasis": [
+            "specific",
+            "remove"
+          ],
+          "words": [
+            {
+              "word": "and",
+              "start": 17.74,
+              "end": 17.91,
+              "probability": 0.971
+            },
+            {
+              "word": "ask",
+              "start": 17.93,
+              "end": 18.11,
+              "probability": 0.988
+            },
+            {
+              "word": "it",
+              "start": 18.15,
+              "end": 18.24,
+              "probability": 0.823
+            },
+            {
+              "word": "to",
+              "start": 18.24,
+              "end": 18.36,
+              "probability": 0.996
+            },
+            {
+              "word": "remove",
+              "start": 18.36,
+              "end": 18.74,
+              "probability": 0.991
+            },
+            {
+              "word": "specific",
+              "start": 18.74,
+              "end": 19.25,
+              "probability": 0.985
+            },
+            {
+              "word": "pages",
+              "start": 19.25,
+              "end": 19.57,
+              "probability": 0.992
+            },
+            {
+              "word": "from",
+              "start": 19.57,
+              "end": 19.81,
+              "probability": 0.995
+            },
+            {
+              "word": "it",
+              "start": 20.03,
+              "end": 20.06,
+              "probability": 0.984
+            }
+          ],
+          "anchor": "lower_chest_safe",
+          "protected_face_zone": {
+            "cx": 0.5,
+            "cy": 0.35,
+            "x": 0.3,
+            "y": 0.18,
+            "w": 0.4,
+            "h": 0.35
+          },
+          "colors": {
+            "bg": "#060913",
+            "primary": "#F3F2F1",
+            "accent": "#4B9DFB",
+            "secondary": "#00E5FF"
+          }
+        },
+        "visuals": [
+          {
+            "type": "ui_showcase",
+            "variant": "pdf_paper_cascade",
+            "placement": "upper_open"
+          },
+          {
+            "type": "particles",
+            "style": "digital_nodes",
+            "density": "low"
+          }
+        ],
+        "sound": {
+          "effects": []
+        },
+        "transition": "zoom_match_cut"
+      },
+      {
+        "scene_id": "scene_010",
+        "start": 20.06,
+        "end": 21.22,
+        "duration": 1.16,
+        "type": "explanation",
+        "spoken_content": "all at once.",
+        "creative_direction": "futuristic_technology",
+        "clean_breathing_room": false,
+        "camera": {
+          "movement": "gentle_pull",
+          "zoom_range": [
+            1.07,
+            1.0
+          ]
+        },
+        "typography": {
+          "preset": "editorial_sans_serif_mix",
+          "text": "all at once.",
+          "emphasis": [
+            "once"
+          ],
+          "words": [
+            {
+              "word": "all",
+              "start": 20.06,
+              "end": 20.35,
+              "probability": 0.986
+            },
+            {
+              "word": "at",
+              "start": 20.54,
+              "end": 20.54,
+              "probability": 0.999
+            },
+            {
+              "word": "once.",
+              "start": 20.57,
+              "end": 21.15,
+              "probability": 0.763
+            }
+          ],
+          "anchor": "lower_chest_safe",
+          "protected_face_zone": {
+            "cx": 0.5,
+            "cy": 0.35,
+            "x": 0.3,
+            "y": 0.18,
+            "w": 0.4,
+            "h": 0.35
+          },
+          "colors": {
+            "bg": "#060913",
+            "primary": "#F3F2F1",
+            "accent": "#4B9DFB",
+            "secondary": "#00E5FF"
+          }
+        },
+        "visuals": [
+          {
+            "type": "ui_showcase",
+            "variant": "green_check_cascade",
+            "placement": "upper_open"
+          }
+        ],
+        "sound": {
+          "effects": []
+        },
+        "transition": "clean_cut"
+      },
+      {
+        "scene_id": "scene_011",
+        "start": 21.22,
+        "end": 22.22,
+        "duration": 1.0,
+        "type": "explanation",
+        "spoken_content": "And that's not all.",
+        "creative_direction": "futuristic_technology",
+        "clean_breathing_room": false,
+        "camera": {
+          "movement": "gentle_push",
+          "zoom_range": [
+            1.0,
+            1.08
+          ]
+        },
+        "typography": {
+          "preset": "hud_callout_card",
+          "text": "And that's not all.",
+          "emphasis": [
+            "that's"
+          ],
+          "words": [
+            {
+              "word": "And",
+              "start": 21.22,
+              "end": 21.38,
+              "probability": 0.995
+            },
+            {
+              "word": "that's",
+              "start": 21.38,
+              "end": 21.71,
+              "probability": 0.993
+            },
+            {
+              "word": "not",
+              "start": 21.73,
+              "end": 21.87,
+              "probability": 0.998
+            },
+            {
+              "word": "all.",
+              "start": 21.87,
+              "end": 22.22,
+              "probability": 0.861
+            }
+          ],
+          "anchor": "lower_chest_safe",
+          "protected_face_zone": {
+            "cx": 0.5,
+            "cy": 0.35,
+            "x": 0.3,
+            "y": 0.18,
+            "w": 0.4,
+            "h": 0.35
+          },
+          "colors": {
+            "bg": "#060913",
+            "primary": "#F3F2F1",
+            "accent": "#4B9DFB",
+            "secondary": "#00E5FF"
+          }
+        },
+        "visuals": [
+          {
+            "type": "ui_showcase",
+            "variant": "split_comparison_bars",
+            "placement": "upper_open"
+          },
+          {
+            "type": "particles",
+            "style": "digital_nodes",
+            "density": "low"
+          }
+        ],
+        "sound": {
+          "effects": [
+            "soft_whoosh"
+          ]
+        },
+        "transition": "clean_cut"
+      },
+      {
+        "scene_id": "scene_012",
+        "start": 22.22,
+        "end": 24.43,
+        "duration": 2.21,
+        "type": "explanation",
+        "spoken_content": "You can also compress, merge, trim,",
+        "creative_direction": "futuristic_technology",
+        "clean_breathing_room": true,
+        "camera": {
+          "movement": "gentle_pull",
+          "zoom_range": [
+            1.07,
+            1.0
+          ]
+        },
+        "typography": {
+          "preset": "whisper_defocus_word",
+          "text": "You can also compress, merge, trim,",
+          "emphasis": [
+            "compress",
+            "merge"
+          ],
+          "words": [
+            {
+              "word": "You",
+              "start": 22.22,
+              "end": 22.42,
+              "probability": 0.994
+            },
+            {
+              "word": "can",
+              "start": 22.42,
+              "end": 22.61,
+              "probability": 0.997
+            },
+            {
+              "word": "also",
+              "start": 22.72,
+              "end": 22.89,
+              "probability": 0.964
+            },
+            {
+              "word": "compress,",
+              "start": 22.89,
+              "end": 23.56,
+              "probability": 0.979
+            },
+            {
+              "word": "merge,",
+              "start": 23.56,
+              "end": 24.03,
+              "probability": 0.872
+            },
+            {
+              "word": "trim,",
+              "start": 24.03,
+              "end": 24.43,
+              "probability": 0.99
+            }
+          ],
+          "anchor": "lower_chest_safe",
+          "protected_face_zone": {
+            "cx": 0.5,
+            "cy": 0.35,
+            "x": 0.3,
+            "y": 0.18,
+            "w": 0.4,
+            "h": 0.35
+          },
+          "colors": {
+            "bg": "#060913",
+            "primary": "#F3F2F1",
+            "accent": "#4B9DFB",
+            "secondary": "#00E5FF"
+          }
+        },
+        "visuals": [
+          {
+            "type": "ui_showcase",
+            "variant": "compression_squeeze",
+            "placement": "upper_open"
+          }
+        ],
+        "sound": {
+          "effects": []
+        },
+        "transition": "clean_cut"
+      },
+      {
+        "scene_id": "scene_013",
+        "start": 24.43,
+        "end": 27.96,
+        "duration": 3.53,
+        "type": "technical_concept",
+        "spoken_content": "resize and convert your images, audio files and videos.",
+        "creative_direction": "futuristic_technology",
+        "clean_breathing_room": false,
+        "camera": {
+          "movement": "gentle_push",
+          "zoom_range": [
+            1.0,
+            1.08
+          ]
+        },
+        "typography": {
+          "preset": "editorial_sans_serif_mix",
+          "text": "resize and convert your images, audio files and videos.",
+          "emphasis": [
+            "convert",
+            "resize"
+          ],
+          "words": [
+            {
+              "word": "resize",
+              "start": 24.43,
+              "end": 24.82,
+              "probability": 0.995
+            },
+            {
+              "word": "and",
+              "start": 24.91,
+              "end": 25.04,
+              "probability": 0.9
+            },
+            {
+              "word": "convert",
+              "start": 25.04,
+              "end": 25.51,
+              "probability": 0.983
+            },
+            {
+              "word": "your",
+              "start": 25.51,
+              "end": 25.78,
+              "probability": 0.981
+            },
+            {
+              "word": "images,",
+              "start": 25.78,
+              "end": 26.32,
+              "probability": 0.978
+            },
+            {
+              "word": "audio",
+              "start": 26.32,
+              "end": 26.6,
+              "probability": 0.99
+            },
+            {
+              "word": "files",
+              "start": 26.79,
+              "end": 27.0,
+              "probability": 0.985
+            },
+            {
+              "word": "and",
+              "start": 27.0,
+              "end": 27.2,
+              "probability": 0.865
+            },
+            {
+              "word": "videos.",
+              "start": 27.2,
+              "end": 27.96,
+              "probability": 0.971
+            }
+          ],
+          "anchor": "lower_chest_safe",
+          "protected_face_zone": {
+            "cx": 0.5,
+            "cy": 0.35,
+            "x": 0.3,
+            "y": 0.18,
+            "w": 0.4,
+            "h": 0.35
+          },
+          "colors": {
+            "bg": "#060913",
+            "primary": "#F3F2F1",
+            "accent": "#4B9DFB",
+            "secondary": "#00E5FF"
+          }
+        },
+        "visuals": [
+          {
+            "type": "ui_showcase",
+            "variant": "waveform_photo_pair",
+            "placement": "upper_open"
+          },
+          {
+            "type": "particles",
+            "style": "digital_nodes",
+            "density": "low"
+          }
+        ],
+        "sound": {
+          "effects": [
+            "soft_whoosh"
+          ]
+        },
+        "transition": "zoom_match_cut"
+      },
+      {
+        "scene_id": "scene_014",
+        "start": 27.96,
+        "end": 30.23,
+        "duration": 2.27,
+        "type": "explanation",
+        "spoken_content": "It even has extra features like temporary",
+        "creative_direction": "futuristic_technology",
+        "clean_breathing_room": false,
+        "camera": {
+          "movement": "gentle_pull",
+          "zoom_range": [
+            1.07,
+            1.0
+          ]
+        },
+        "typography": {
+          "preset": "hud_callout_card",
+          "text": "It even has extra features like temporary",
+          "emphasis": [
+            "temporary",
+            "features"
+          ],
+          "words": [
+            {
+              "word": "It",
+              "start": 27.96,
+              "end": 28.09,
+              "probability": 0.172
+            },
+            {
+              "word": "even",
+              "start": 28.09,
+              "end": 28.35,
+              "probability": 0.978
+            },
+            {
+              "word": "has",
+              "start": 28.46,
+              "end": 28.54,
+              "probability": 0.99
+            },
+            {
+              "word": "extra",
+              "start": 28.54,
+              "end": 28.86,
+              "probability": 0.965
+            },
+            {
+              "word": "features",
+              "start": 28.86,
+              "end": 29.36,
+              "probability": 0.995
+            },
+            {
+              "word": "like",
+              "start": 29.39,
+              "end": 29.5,
+              "probability": 0.975
+            },
+            {
+              "word": "temporary",
+              "start": 29.64,
+              "end": 30.23,
+              "probability": 0.744
+            }
+          ],
+          "anchor": "lower_chest_safe",
+          "protected_face_zone": {
+            "cx": 0.5,
+            "cy": 0.35,
+            "x": 0.3,
+            "y": 0.18,
+            "w": 0.4,
+            "h": 0.35
+          },
+          "colors": {
+            "bg": "#060913",
+            "primary": "#F3F2F1",
+            "accent": "#4B9DFB",
+            "secondary": "#00E5FF"
+          }
+        },
+        "visuals": [
+          {
+            "type": "ui_showcase",
+            "variant": "ephemeral_cloud_vault",
+            "placement": "upper_open"
+          }
+        ],
+        "sound": {
+          "effects": []
+        },
+        "transition": "clean_cut"
+      },
+      {
+        "scene_id": "scene_015",
+        "start": 30.23,
+        "end": 32.84,
+        "duration": 2.61,
+        "type": "technical_concept",
+        "spoken_content": "storage, URL children and dummy data and data.",
+        "creative_direction": "futuristic_technology",
+        "clean_breathing_room": false,
+        "camera": {
+          "movement": "gentle_push",
+          "zoom_range": [
+            1.0,
+            1.08
+          ]
+        },
+        "typography": {
+          "preset": "editorial_sans_serif_mix",
+          "text": "storage, URL children and dummy data and data.",
+          "emphasis": [
+            "data"
+          ],
+          "words": [
+            {
+              "word": "storage,",
+              "start": 30.23,
+              "end": 30.82,
+              "probability": 0.965
+            },
+            {
+              "word": "URL",
+              "start": 30.82,
+              "end": 31.01,
+              "probability": 0.839
+            },
+            {
+              "word": "children",
+              "start": 31.01,
+              "end": 31.52,
+              "probability": 0.098
+            },
+            {
+              "word": "and",
+              "start": 31.6,
+              "end": 31.72,
+              "probability": 0.52
+            },
+            {
+              "word": "dummy",
+              "start": 31.72,
+              "end": 31.98,
+              "probability": 0.995
+            },
+            {
+              "word": "data",
+              "start": 32.04,
+              "end": 32.29,
+              "probability": 0.667
+            },
+            {
+              "word": "and",
+              "start": 32.3,
+              "end": 32.49,
+              "probability": 0.432
+            },
+            {
+              "word": "data.",
+              "start": 32.53,
+              "end": 32.84,
+              "probability": 0.841
+            }
+          ],
+          "anchor": "lower_chest_safe",
+          "protected_face_zone": {
+            "cx": 0.5,
+            "cy": 0.35,
+            "x": 0.3,
+            "y": 0.18,
+            "w": 0.4,
+            "h": 0.35
+          },
+          "colors": {
+            "bg": "#060913",
+            "primary": "#F3F2F1",
+            "accent": "#4B9DFB",
+            "secondary": "#00E5FF"
+          }
+        },
+        "visuals": [
+          {
+            "type": "ui_showcase",
+            "variant": "json_data_matrix",
+            "placement": "upper_open"
+          },
+          {
+            "type": "particles",
+            "style": "digital_nodes",
+            "density": "low"
+          }
+        ],
+        "sound": {
+          "effects": [
+            "soft_whoosh"
+          ]
+        },
+        "transition": "clean_cut"
+      },
+      {
+        "scene_id": "scene_016",
+        "start": 33.34,
+        "end": 35.27,
+        "duration": 1.93,
+        "type": "explanation",
+        "spoken_content": "Basically, it's all in one workspace for managing",
+        "creative_direction": "futuristic_technology",
+        "clean_breathing_room": false,
+        "camera": {
+          "movement": "gentle_pull",
+          "zoom_range": [
+            1.07,
+            1.0
+          ]
+        },
+        "typography": {
+          "preset": "editorial_sans_serif_mix",
+          "text": "Basically, it's all in one workspace for managing",
+          "emphasis": [
+            "Basically",
+            "workspace"
+          ],
+          "words": [
+            {
+              "word": "Basically,",
+              "start": 33.34,
+              "end": 33.46,
+              "probability": 0.81
+            },
+            {
+              "word": "it's",
+              "start": 33.46,
+              "end": 33.68,
+              "probability": 0.979
+            },
+            {
+              "word": "all",
+              "start": 33.68,
+              "end": 33.85,
+              "probability": 0.989
+            },
+            {
+              "word": "in",
+              "start": 33.85,
+              "end": 33.93,
+              "probability": 0.981
+            },
+            {
+              "word": "one",
+              "start": 34.03,
+              "end": 34.13,
+              "probability": 0.988
+            },
+            {
+              "word": "workspace",
+              "start": 34.13,
+              "end": 34.64,
+              "probability": 0.903
+            },
+            {
+              "word": "for",
+              "start": 34.64,
+              "end": 34.81,
+              "probability": 0.458
+            },
+            {
+              "word": "managing",
+              "start": 34.81,
+              "end": 35.27,
+              "probability": 0.901
+            }
+          ],
+          "anchor": "lower_chest_safe",
+          "protected_face_zone": {
+            "cx": 0.5,
+            "cy": 0.35,
+            "x": 0.3,
+            "y": 0.18,
+            "w": 0.4,
+            "h": 0.35
+          },
+          "colors": {
+            "bg": "#060913",
+            "primary": "#F3F2F1",
+            "accent": "#4B9DFB",
+            "secondary": "#00E5FF"
+          }
+        },
+        "visuals": [
+          {
+            "type": "ui_showcase",
+            "variant": "workflow_bento_duo",
+            "placement": "upper_open"
+          }
+        ],
+        "sound": {
+          "effects": []
+        },
+        "transition": "clean_cut"
+      },
+      {
+        "scene_id": "scene_017",
+        "start": 35.27,
+        "end": 37.64,
+        "duration": 2.37,
+        "type": "explanation",
+        "spoken_content": "your files without having to worry about visiting",
+        "creative_direction": "futuristic_technology",
+        "clean_breathing_room": false,
+        "camera": {
+          "movement": "gentle_push",
+          "zoom_range": [
+            1.0,
+            1.08
+          ]
+        },
+        "typography": {
+          "preset": "hud_callout_card",
+          "text": "your files without having to worry about visiting",
+          "emphasis": [
+            "visiting",
+            "without"
+          ],
+          "words": [
+            {
+              "word": "your",
+              "start": 35.27,
+              "end": 35.48,
+              "probability": 0.975
+            },
+            {
+              "word": "files",
+              "start": 35.51,
+              "end": 35.78,
+              "probability": 0.973
+            },
+            {
+              "word": "without",
+              "start": 35.78,
+              "end": 36.18,
+              "probability": 0.979
+            },
+            {
+              "word": "having",
+              "start": 36.18,
+              "end": 36.52,
+              "probability": 0.96
+            },
+            {
+              "word": "to",
+              "start": 36.52,
+              "end": 36.63,
+              "probability": 0.997
+            },
+            {
+              "word": "worry",
+              "start": 36.63,
+              "end": 37.0,
+              "probability": 0.994
+            },
+            {
+              "word": "about",
+              "start": 37.0,
+              "end": 37.22,
+              "probability": 0.781
+            },
+            {
+              "word": "visiting",
+              "start": 37.41,
+              "end": 37.64,
+              "probability": 0.985
+            }
+          ],
+          "anchor": "lower_chest_safe",
+          "protected_face_zone": {
+            "cx": 0.5,
+            "cy": 0.35,
+            "x": 0.3,
+            "y": 0.18,
+            "w": 0.4,
+            "h": 0.35
+          },
+          "colors": {
+            "bg": "#060913",
+            "primary": "#F3F2F1",
+            "accent": "#4B9DFB",
+            "secondary": "#00E5FF"
+          }
+        },
+        "visuals": [
+          {
+            "type": "ui_showcase",
+            "variant": "drag_drop_portal",
+            "placement": "upper_open"
+          },
+          {
+            "type": "particles",
+            "style": "digital_nodes",
+            "density": "low"
+          }
+        ],
+        "sound": {
+          "effects": [
+            "soft_whoosh"
+          ]
+        },
+        "transition": "zoom_match_cut"
+      },
+      {
+        "scene_id": "scene_018",
+        "start": 37.64,
+        "end": 39.04,
+        "duration": 1.4,
+        "type": "explanation",
+        "spoken_content": "five different websites.",
+        "creative_direction": "futuristic_technology",
+        "clean_breathing_room": true,
+        "camera": {
+          "movement": "gentle_pull",
+          "zoom_range": [
+            1.07,
+            1.0
+          ]
+        },
+        "typography": {
+          "preset": "whisper_defocus_word",
+          "text": "five different websites.",
+          "emphasis": [
+            "different",
+            "websites"
+          ],
+          "words": [
+            {
+              "word": "five",
+              "start": 37.64,
+              "end": 37.87,
+              "probability": 0.892
+            },
+            {
+              "word": "different",
+              "start": 38.14,
+              "end": 38.39,
+              "probability": 0.993
+            },
+            {
+              "word": "websites.",
+              "start": 38.45,
+              "end": 39.04,
+              "probability": 0.988
+            }
+          ],
+          "anchor": "lower_chest_safe",
+          "protected_face_zone": {
+            "cx": 0.5,
+            "cy": 0.35,
+            "x": 0.3,
+            "y": 0.18,
+            "w": 0.4,
+            "h": 0.35
+          },
+          "colors": {
+            "bg": "#060913",
+            "primary": "#F3F2F1",
+            "accent": "#4B9DFB",
+            "secondary": "#00E5FF"
+          }
+        },
+        "visuals": [
+          {
+            "type": "ui_showcase",
+            "variant": "multi_photo_implosion",
+            "placement": "upper_open"
+          }
+        ],
+        "sound": {
+          "effects": []
+        },
+        "transition": "clean_cut"
+      },
+      {
+        "scene_id": "scene_019",
+        "start": 39.04,
+        "end": 41.01,
+        "duration": 1.97,
+        "type": "technical_concept",
+        "spoken_content": "So if you work with files regularly, toolchat",
+        "creative_direction": "futuristic_technology",
+        "clean_breathing_room": false,
+        "camera": {
+          "movement": "gentle_push",
+          "zoom_range": [
+            1.0,
+            1.08
+          ]
+        },
+        "typography": {
+          "preset": "editorial_sans_serif_mix",
+          "text": "So if you work with files regularly, toolchat",
+          "emphasis": [
+            "regularly",
+            "toolchat"
+          ],
+          "words": [
+            {
+              "word": "So",
+              "start": 39.04,
+              "end": 39.14,
+              "probability": 0.991
+            },
+            {
+              "word": "if",
+              "start": 39.14,
+              "end": 39.24,
+              "probability": 0.984
+            },
+            {
+              "word": "you",
+              "start": 39.24,
+              "end": 39.4,
+              "probability": 0.998
+            },
+            {
+              "word": "work",
+              "start": 39.54,
+              "end": 39.61,
+              "probability": 0.993
+            },
+            {
+              "word": "with",
+              "start": 39.61,
+              "end": 39.78,
+              "probability": 0.998
+            },
+            {
+              "word": "files",
+              "start": 39.85,
+              "end": 40.07,
+              "probability": 0.988
+            },
+            {
+              "word": "regularly,",
+              "start": 40.07,
+              "end": 40.59,
+              "probability": 0.98
+            },
+            {
+              "word": "toolchat",
+              "start": 40.72,
+              "end": 41.01,
+              "probability": 0.874
+            }
+          ],
+          "anchor": "lower_chest_safe",
+          "protected_face_zone": {
+            "cx": 0.5,
+            "cy": 0.35,
+            "x": 0.3,
+            "y": 0.18,
+            "w": 0.4,
+            "h": 0.35
+          },
+          "colors": {
+            "bg": "#060913",
+            "primary": "#F3F2F1",
+            "accent": "#4B9DFB",
+            "secondary": "#00E5FF"
+          }
+        },
+        "visuals": [
+          {
+            "type": "ui_showcase",
+            "variant": "aspect_morph_frame",
+            "placement": "upper_open"
+          },
+          {
+            "type": "particles",
+            "style": "digital_nodes",
+            "density": "low"
+          }
+        ],
+        "sound": {
+          "effects": [
+            "soft_whoosh"
+          ]
+        },
+        "transition": "clean_cut"
+      },
+      {
+        "scene_id": "scene_020",
+        "start": 41.13,
+        "end": 42.68,
+        "duration": 1.55,
+        "type": "conclusion",
+        "spoken_content": "is definitely worth checking out.",
+        "creative_direction": "futuristic_technology",
+        "clean_breathing_room": false,
+        "camera": {
+          "movement": "ease_pull_out",
+          "zoom_range": [
+            1.12,
+            1.0
+          ]
+        },
+        "typography": {
+          "preset": "hud_callout_card",
+          "text": "is definitely worth checking out.",
+          "emphasis": [
+            "definitely",
+            "checking"
+          ],
+          "words": [
+            {
+              "word": "is",
+              "start": 41.13,
+              "end": 41.18,
+              "probability": 0.992
+            },
+            {
+              "word": "definitely",
+              "start": 41.18,
+              "end": 41.69,
+              "probability": 0.997
+            },
+            {
+              "word": "worth",
+              "start": 41.71,
+              "end": 41.97,
+              "probability": 0.999
+            },
+            {
+              "word": "checking",
+              "start": 41.97,
+              "end": 42.39,
+              "probability": 0.999
+            },
+            {
+              "word": "out.",
+              "start": 42.39,
+              "end": 42.68,
+              "probability": 0.974
+            }
+          ],
+          "anchor": "lower_chest_safe",
+          "protected_face_zone": {
+            "cx": 0.5,
+            "cy": 0.35,
+            "x": 0.3,
+            "y": 0.18,
+            "w": 0.4,
+            "h": 0.35
+          },
+          "colors": {
+            "bg": "#060913",
+            "primary": "#F3F2F1",
+            "accent": "#4B9DFB",
+            "secondary": "#00E5FF"
+          }
+        },
+        "visuals": [
+          {
+            "type": "ui_showcase",
+            "variant": "cta_finale_lockup",
+            "placement": "upper_open"
+          }
+        ],
+        "sound": {
+          "effects": []
+        },
+        "transition": "clean_cut"
+      }
+    ],
+    "validation": {
+      "valid": true,
+      "errors": []
+    }
+  }
+}

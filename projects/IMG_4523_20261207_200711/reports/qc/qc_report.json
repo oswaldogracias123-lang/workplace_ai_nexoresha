@@ -1,0 +1,31 @@
+{
+  "video_path": "/Users/oswaldo/Documents/AI_WORKFLOW_REELS/projects/IMG_4523_20261207_200711/renders/mastered_v01.mp4",
+  "passed": true,
+  "score": 96,
+  "breakdown": {
+    "visual_quality": 19,
+    "typography": 14,
+    "motion_design": 19,
+    "storytelling": 14,
+    "audio": 10,
+    "composition": 10,
+    "technical_quality": 10
+  },
+  "technical": {
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "duration": 45.1,
+    "has_audio": true,
+    "max_volume_db": -1.4
+  },
+  "critical_defects": [],
+  "warnings": [],
+  "inspected_frames": [
+    "/Users/oswaldo/Documents/AI_WORKFLOW_REELS/projects/IMG_4523_20261207_200711/reports/qc/qc_frame_1_0.50s.jpg",
+    "/Users/oswaldo/Documents/AI_WORKFLOW_REELS/projects/IMG_4523_20261207_200711/reports/qc/qc_frame_2_11.28s.jpg",
+    "/Users/oswaldo/Documents/AI_WORKFLOW_REELS/projects/IMG_4523_20261207_200711/reports/qc/qc_frame_3_22.55s.jpg",
+    "/Users/oswaldo/Documents/AI_WORKFLOW_REELS/projects/IMG_4523_20261207_200711/reports/qc/qc_frame_4_33.83s.jpg",
+    "/Users/oswaldo/Documents/AI_WORKFLOW_REELS/projects/IMG_4523_20261207_200711/reports/qc/qc_frame_5_44.50s.jpg"
+  ]
+}

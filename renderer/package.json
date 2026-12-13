@@ -1,0 +1,27 @@
+{
+  "name": "viralframe-renderer",
+  "version": "2.0.0",
+  "private": true,
+  "description": "VIRALFRAME AI Hybrid Motion Graphics, 3D & Compositing Engine",
+  "scripts": {
+    "render": "remotion render src/index.ts ViralFrameReel",
+    "studio": "remotion studio src/index.ts"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.0",
+    "@remotion/google-fonts": "4.0.549",
+    "@remotion/paths": "4.0.549",
+    "@remotion/renderer": "^4.0.0",
+    "gsap": "^3.12.5",
+    "lucide-react": "^0.460.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.0",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/three": "^0.170.0",
+    "typescript": "^5.7.2"
+  }
+}

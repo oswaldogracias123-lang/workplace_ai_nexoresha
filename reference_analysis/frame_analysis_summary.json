@@ -1,0 +1,164 @@
+[
+  {
+    "ref_id": "reference_01",
+    "media_path": "reference_analysis/downloaded_references/reference_01/reference_01_thumb.jpg",
+    "is_video": false,
+    "width": 720,
+    "height": 1280,
+    "fps": 0.0,
+    "duration": 0.0,
+    "total_frames_extracted": 1,
+    "scene_change_timestamps": [],
+    "dominant_colors": [
+      "#070303",
+      "#3a2323",
+      "#6b4545",
+      "#997e7e",
+      "#dad2d3"
+    ],
+    "avg_brightness": 0.10749368106617647,
+    "avg_contrast": 0.33060790887984975,
+    "avg_saturation": 0.41479627076525055,
+    "motion_profile": [],
+    "high_motion_segments": [],
+    "contact_sheet_path": "reference_analysis/contact_sheets/reference_01_sheet.jpg",
+    "frame_paths": [
+      "reference_analysis/extracted_frames/reference_01/frame_0000_0.00s.jpg"
+    ]
+  },
+  {
+    "ref_id": "reference_02",
+    "media_path": "reference_analysis/downloaded_references/reference_02/reference_02_thumb.jpg",
+    "is_video": false,
+    "width": 576,
+    "height": 1024,
+    "fps": 0.0,
+    "duration": 0.0,
+    "total_frames_extracted": 1,
+    "scene_change_timestamps": [],
+    "dominant_colors": [
+      "#090a0c",
+      "#231f1e",
+      "#53392b",
+      "#8e5e43",
+      "#cd9d79"
+    ],
+    "avg_brightness": 0.19499068914675244,
+    "avg_contrast": 0.36946043788781346,
+    "avg_saturation": 0.39608878341375614,
+    "motion_profile": [],
+    "high_motion_segments": [],
+    "contact_sheet_path": "reference_analysis/contact_sheets/reference_02_sheet.jpg",
+    "frame_paths": [
+      "reference_analysis/extracted_frames/reference_02/frame_0000_0.00s.jpg"
+    ]
+  },
+  {
+    "ref_id": "reference_03",
+    "media_path": "reference_analysis/downloaded_references/reference_03/reference_03_thumb.jpg",
+    "is_video": false,
+    "width": 720,
+    "height": 1280,
+    "fps": 0.0,
+    "duration": 0.0,
+    "total_frames_extracted": 1,
+    "scene_change_timestamps": [],
+    "dominant_colors": [
+      "#52363c",
+      "#78635e",
+      "#2b171c",
+      "#f3f2f1",
+      "#b9b4b0"
+    ],
+    "avg_brightness": 0.37395510791122,
+    "avg_contrast": 0.4521346572405381,
+    "avg_saturation": 0.3436092984068627,
+    "motion_profile": [],
+    "high_motion_segments": [],
+    "contact_sheet_path": "reference_analysis/contact_sheets/reference_03_sheet.jpg",
+    "frame_paths": [
+      "reference_analysis/extracted_frames/reference_03/frame_0000_0.00s.jpg"
+    ]
+  },
+  {
+    "ref_id": "reference_04",
+    "media_path": "reference_analysis/downloaded_references/reference_04/reference_04_thumb.jpg",
+    "is_video": false,
+    "width": 736,
+    "height": 1308,
+    "fps": 0.0,
+    "duration": 0.0,
+    "total_frames_extracted": 1,
+    "scene_change_timestamps": [],
+    "dominant_colors": [
+      "#060a29",
+      "#4b9dfb",
+      "#b0869c",
+      "#5d3647",
+      "#1967d6"
+    ],
+    "avg_brightness": 0.6006488979550071,
+    "avg_contrast": 0.5083654282414399,
+    "avg_saturation": 0.6803575275177216,
+    "motion_profile": [],
+    "high_motion_segments": [],
+    "contact_sheet_path": "reference_analysis/contact_sheets/reference_04_sheet.jpg",
+    "frame_paths": [
+      "reference_analysis/extracted_frames/reference_04/frame_0000_0.00s.jpg"
+    ]
+  },
+  {
+    "ref_id": "reference_05",
+    "media_path": "reference_analysis/downloaded_references/reference_05/reference_05_thumb.jpg",
+    "is_video": false,
+    "width": 736,
+    "height": 1308,
+    "fps": 0.0,
+    "duration": 0.0,
+    "total_frames_extracted": 1,
+    "scene_change_timestamps": [],
+    "dominant_colors": [
+      "#1a1315",
+      "#e3dde5",
+      "#533b40",
+      "#a48586",
+      "#ab0723"
+    ],
+    "avg_brightness": 0.46277914486496635,
+    "avg_contrast": 0.6602543525476947,
+    "avg_saturation": 0.3266187069994864,
+    "motion_profile": [],
+    "high_motion_segments": [],
+    "contact_sheet_path": "reference_analysis/contact_sheets/reference_05_sheet.jpg",
+    "frame_paths": [
+      "reference_analysis/extracted_frames/reference_05/frame_0000_0.00s.jpg"
+    ]
+  },
+  {
+    "ref_id": "reference_06",
+    "media_path": "reference_analysis/downloaded_references/reference_06/reference_06_thumb.jpg",
+    "is_video": false,
+    "width": 720,
+    "height": 1280,
+    "fps": 0.0,
+    "duration": 0.0,
+    "total_frames_extracted": 1,
+    "scene_change_timestamps": [],
+    "dominant_colors": [
+      "#1b1815",
+      "#432d20",
+      "#714d3a",
+      "#9e8676",
+      "#dad5c8"
+    ],
+    "avg_brightness": 0.29025745081018517,
+    "avg_contrast": 0.41809939368775856,
+    "avg_saturation": 0.34502932666122005,
+    "motion_profile": [],
+    "high_motion_segments": [],
+    "contact_sheet_path": "reference_analysis/contact_sheets/reference_06_sheet.jpg",
+    "frame_paths": [
+      "reference_analysis/extracted_frames/reference_06/frame_0000_0.00s.jpg"
+    ]
+  }
+]

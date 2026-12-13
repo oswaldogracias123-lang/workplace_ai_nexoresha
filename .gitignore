@@ -1,0 +1,30 @@
+# Python / Virtualenv
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Node / Remotion
+renderer/node_modules/
+renderer/build/
+renderer/out/
+
+# Large media, raw footage, renders & ML models (exceed GitHub 100 MB limit)
+*.mov
+*.mp4
+*.webm
+*.mkv
+*.avi
+*.wav
+exports/
+projects/*/renders/
+config/models/*.tflite
+videos/
+input/
+
+# Logs & OS files
+logs/
+.DS_Store
+*.log
+.env
+.env.*
